@@ -1,0 +1,16 @@
+[package]
+name = "fpdb-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+argparse = "0.2.2"
+zstd = "0.13.3"
+
+[[bin]]
+name = "database"
+path = "src/database/main.rs"
+
+[[bin]]
+name = "printing"
+path = "src/printing/main.rs"
