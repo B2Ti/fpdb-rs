@@ -1,11 +1,13 @@
-use std::io;
+use std::iter::Enumerate;
 use std::time::{SystemTime, UNIX_EPOCH};
+use std::{clone, io, u8};
 
 const RESULT_PATH: &str = "database-results/";
 const THREAD_PATH: &str = "thread-$1/";
 const FILE_NAME: &str = "seeds_$1-$2.bin";
 
 use crate::shared::{
+    bitbuffer::BitVec,
     bits_array::BitsArray,
     bloon_stats::{BAD_TYPE, FBAD_TYPE, get_cash},
     compressed_file::{CompressedFile, FileMode},
@@ -159,64 +161,62 @@ impl SeedResults {
             cash50: Vec::new(),
         }
     }
-    fn last_significant_round(&self) -> usize {
-        let mut index: usize = self.cash50.len();
-        if self.num_bads.len() != index {
-            panic!("lengths are not equal");
-        }
-        if self.num_fbads.len() != index {
-            panic!("lengths are not equal");
-        }
-        loop {
-            if self.num_bads[index - 2] != self.num_bads[index - 1] {
-                return index;
-            }
-            if self.num_fbads[index - 2] != self.num_fbads[index - 1] {
-                return index;
-            }
-            if self.cash50[index - 2] != self.cash50[index - 1] {
-                return index;
-            }
-            if index == 0 {
-                return index;
-            }
-            index -= 1;
-        }
-    }
-    fn to_compressed(&self) -> Vec<u8> {
-        let mut bytes = Vec::from(self.seed.to_ne_bytes());
-        let final_round = self.last_significant_round();
-        bytes.extend(
-            u16::try_from(final_round)
-                .unwrap()
-                .to_ne_bytes(),
-        );
-        for index in 0..=final_round {
-            bytes.push(self.num_bads[index]);
-            bytes.push(self.num_fbads[index]);
-            bytes.extend(self.cash50[index].to_ne_bytes());
-        }
-        return bytes;
-    }
-    fn write_bads(&self, file: &mut CompressedFile) -> io::Result<()> {
-        let mut largest_delta_bads = 0u32;
-        let mut previous = 0u8;
-        for num_bads in &self.num_bads {
-            if *num_bads >= previous {
-                let sign = 0;
-                let delta = num_bads - previous;
-                let delta_size = 1 + bitsize(delta.into());
-                if delta_size > largest_delta_bads {
-                    largest_delta_bads = delta_size;
-                }
-            } else {
-                let sign = 1;
-            }
-        }
-        Ok(())
-    }
+    // fn get_deltas(vector: &[u8]) -> DeltaCompression {
+    //     let mut largest_increase = 0;
+    //     let mut largest_decrease = 0;
+    //     let mut current = vector[0];
+    //     for val in &vector[1..] {
+    //         if (*val) >= current {
+    //             let increase = val - current;
+    //             if increase > largest_increase {
+    //                 largest_increase = increase;
+    //             }
+    //         } else {
+    //             let decrease = current - val;
+    //             if decrease > largest_decrease {
+    //                 largest_decrease = decrease;
+    //             }
+    //         }
+    //         current = *val;
+    //     }
+    //     return DeltaCompression {
+    //         largest_increase,
+    //         largest_decrease,
+    //     };
+    // }
+    // fn compress_arr(array: &[u8], buffer: &mut BitVec) {
+    //     let DeltaCompression {
+    //         largest_increase,
+    //         largest_decrease,
+    //     } = SeedResults::get_deltas(&array);
+    //     let size = usize::from(
+    //         u8::try_from(bitsize((largest_increase + largest_decrease).into())).unwrap(),
+    //     );
+    //     let length = u16::try_from(array.len()).unwrap();
+    //     let mut current: i16 = array[0].into();
+
+    //     buffer.push56(length.into(), 16);
+    //     buffer.push56(size.try_into().unwrap(), 8);
+    //     buffer.push56(largest_increase.into(), 8);
+    //     buffer.push56(largest_decrease.into(), 8);
+    //     buffer.push56(current.try_into().unwrap(), 8);
+
+    //     for val_ in &array[1..] {
+    //         let val: i16 = (*val_).into();
+    //         let delta = u8::try_from(current - val + i16::from(largest_decrease)).unwrap();
+
+    //         buffer.push56(delta.into(), size);
+
+    //         current = val;
+    //     }
+    // }
     pub fn write_to_file(&self, file: &mut CompressedFile) -> io::Result<()> {
-        file.write56(self.seed.into(), 32);
+        let mut buffer = BitVec::new();
+        buffer.push56(self.seed.into(), 32);
+        buffer.diff_compress(&self.num_fbads);
+        buffer.diff_compress(&self.num_bads);
+        buffer.diff_compress(&self.cash50);
+        // file.write56(self.seed.into(), 32);
         Ok(())
     }
 }
@@ -251,6 +251,28 @@ pub fn search_single_seed(
     results
 }
 
+#[derive(Clone)]
+struct BestSeed {
+    cash50: u64,
+    seed: u32,
+    round: u16,
+}
+
+fn compare_best_seeds(best_seeds: &mut [BestSeed], results: &SeedResults, start_round: u16) {
+    let mut total_cash: u64 = 0u64;
+    for (round_offset, cash) in results.cash50.iter().enumerate() {
+        let round = round_offset + usize::from(start_round);
+        let seed = results.seed;
+        best_seeds[round_offset].round = round.try_into().unwrap();
+        total_cash += u64::from(*cash); 
+        if best_seeds[round_offset].cash50 < total_cash {
+            best_seeds[round_offset].cash50 = total_cash;
+            best_seeds[round_offset].seed = seed;
+            println!("found seed: {seed} which has {total_cash} on round {round}")
+        }
+    }
+}
+
 pub fn search_seeds(arg: SeedSearchingArgument) -> io::Result<()> {
     std::fs::create_dir_all(format!(
         "{}{}",
@@ -277,24 +299,29 @@ pub fn search_seeds(arg: SeedSearchingArgument) -> io::Result<()> {
             THREAD_PATH.replace("$1", &format!("{}", arg.thread_index)),
             fname.replace("$2", &format!("{}", seed_end))
         );
-        let mut file = CompressedFile::new_from_seeds(
+        let mut file = CompressedFile::new(
             file_name.as_str(),
-            FileMode::Write,
-            (arg.round_end - arg.round_start).into(),
-            arg.fragment_size.try_into().unwrap(),
+            FileMode::Write
+            // (arg.round_end - arg.round_start).into(),
+            // arg.fragment_size.try_into().unwrap(),
         );
+
+        let mut best_seeds: Vec<BestSeed> = vec![BestSeed{
+            round: 0, seed: 0, cash50: 0
+        }; arg.round_end.into()];
 
         for fragment in 0..arg.fragments_per_file {
             for seed in 0..arg.fragment_size {
                 let current_seed = seed + arg.fragment_size * fragment + seed_begin;
-                let results = search_single_seed(
+                let results: SeedResults = search_single_seed(
                     current_seed,
                     arg.round_start,
                     arg.round_end,
                     &mut cache,
                     &groups,
                 );
-                results.write_to_file(&mut file)?;
+                compare_best_seeds(&mut best_seeds, &results, arg.round_start);
+                // results.write_to_file(&mut file)?;
                 if arg.thread_index == 0 {
                     let current_seed = arg.fragment_size * (fragment + 1) + seed_begin;
                     let time_now = SystemTime::now()
@@ -305,7 +332,7 @@ pub fn search_seeds(arg: SeedSearchingArgument) -> io::Result<()> {
                     display_progress(current_seed, time_taken, &arg);
                 }
             }
-            file.flush(11)?;
+            // file.flush(11)?;
         }
     }
     Ok(())

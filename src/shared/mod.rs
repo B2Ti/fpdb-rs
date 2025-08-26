@@ -1,3 +1,4 @@
+pub mod bitbuffer;
 pub mod bits_array;
 pub mod bloon_stats;
 pub mod compressed_file;

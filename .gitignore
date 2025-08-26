@@ -1,3 +1,9 @@
 .vscode/
+.mypy_cache/
 database-results/
 target/
+
+*.exe
+*.out
+
+results.json
