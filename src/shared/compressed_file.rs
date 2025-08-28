@@ -2,14 +2,13 @@
 use std::io;
 use std::io::Write;
 use std::io::Read;
-use std::io::Seek;
 use std::mem;
 use std::fs;
 use std::fs::OpenOptions;
 
 use zstd::bulk::decompress_to_buffer;
 
-use crate::shared::bitbuffer::BitVec;
+// use crate::shared::bitbuffer::BitVec;
 
 // pub struct BitVec {
 //     buffer: Vec<u8>,
@@ -113,15 +112,18 @@ impl CompressedFile {
             OpenOptions::new()
                 .create(true)
                 .write(true)
+                .truncate(true)
                 .open(file_name)
         }.unwrap();
         CompressedFile { file: file }
     }
-    pub fn write_buffer(&mut self, buffer: BitVec, level: i32) -> io::Result<()> {
-        let data: &[u8] = buffer.get_buffer();
-        let mut encoded_data: Vec<u8> = zstd::bulk::compress(&data, level)?;
+    pub fn write_buffer(&mut self, buffer: &[u8], level: i32) -> io::Result<()> {
+        // let data_size = data.len();
+        let mut encoded_data: Vec<u8> = zstd::bulk::compress(&buffer, level)?;
+        // let encoded_size = encoded_data.len();
+        // println!("\ndatasize: {data_size}, encodedsize: {encoded_size}");
         self.file.write_all(&encoded_data.len().to_ne_bytes())?;
-        self.file.write_all(&data.len().to_ne_bytes())?;
+        self.file.write_all(&buffer.len().to_ne_bytes())?;
         self.file.write_all(&mut encoded_data)?;
         Ok(())
     }

@@ -1,6 +1,6 @@
-use std::ops::{Add, Sub};
-use std::fmt::Debug;
 use std::convert::TryFrom;
+use std::fmt::Debug;
+use std::ops::{Add, Sub};
 
 macro_rules! from {
     ($t: ty, $e: expr) => {
@@ -27,12 +27,18 @@ struct DeltaCompression<T> {
     largest_decrease: T,
 }
 
-fn get_deltas<T>(vector: &[T]) -> DeltaCompression<T> 
-where T: Clone + Ord + Sub<Output = T> + TryFrom<u64>, <T as TryFrom<u64>>::Error: Debug {
+fn get_deltas<T>(vector: &[T]) -> DeltaCompression<T>
+where
+    T: Clone + Ord + Sub<Output = T> + TryFrom<u64>,
+    <T as TryFrom<u64>>::Error: Debug,
+{
     let mut largest_increase = from!(T, 0);
     let mut largest_decrease = from!(T, 0);
     let mut current = vector[0].clone();
     for val in &vector[1..] {
+        if (*val) == vector[369] {
+            std::hint::black_box(());
+        }
         if (*val) >= current {
             let increase = (val.clone()) - current;
             if increase > largest_increase {
@@ -69,6 +75,10 @@ impl BitVec {
             buffer: Vec::with_capacity(capacity),
             index: 0,
         }
+    }
+    pub fn from_vec(buffer: Vec<u8>) -> Self {
+        let len  = buffer.len();
+        BitVec { buffer: buffer, index: 8 * len }
     }
     pub fn reserve(&mut self, additional: usize) {
         self.buffer.reserve(additional);
@@ -150,6 +160,10 @@ impl BitVec {
 
         result
     }
+    pub fn clear(&mut self) {
+        self.buffer.clear();
+        self.index = 0;
+    }
     // pub fn diff_compress(&mut self, array: &[u8]) {
     //     let DeltaCompression {
     //         largest_increase,
@@ -176,13 +190,26 @@ impl BitVec {
     //     }
     // }
     pub fn diff_compress<T>(&mut self, array: &[T])
-where T: Clone + Ord + Sub<Output = T> + Add<Output = T> + TryFrom<u64> + Into<u32> + Into<u64>, <T as TryFrom<u64>>::Error: Debug {
+    where
+        T: Clone + Ord + Sub<Output = T> + Add<Output = T> + TryFrom<u64> + Into<u32> + Into<u64>,
+        <T as TryFrom<u64>>::Error: Debug,
+    {
+        {
+            let v1: u32 = array[369].clone().into();
+            let v2: u32 = array[370].clone().into();
+            if v1 == 26 && v2 == 37 {
+                std::hint::black_box(())
+            }
+        }
         let DeltaCompression {
             largest_increase,
             largest_decrease,
         } = get_deltas(&array);
         let size = usize::from(
-            u8::try_from(bitsize(u32::try_from(largest_increase + largest_decrease.clone()).unwrap())).unwrap(),
+            u8::try_from(bitsize(
+                u32::try_from(largest_increase + largest_decrease.clone()).unwrap(),
+            ))
+            .unwrap(),
         );
         let length = u16::try_from(array.len()).unwrap();
         let mut current = array[0].clone();
@@ -193,7 +220,14 @@ where T: Clone + Ord + Sub<Output = T> + Add<Output = T> + TryFrom<u64> + Into<u
         self.push56(current.clone().try_into().unwrap(), 8);
 
         for val in &array[1..] {
-            let delta = (current.clone() + largest_decrease.clone()) - val.clone();
+            let offset = val.clone() + largest_decrease.clone();
+            if offset < *val {
+                let v: u32 = val.clone().into();
+                let c: u32 = current.clone().into();
+                let l: u32 = largest_decrease.into();
+                panic!("{v}, {c}, {l}")
+            }
+            let delta = offset - current.clone();
 
             self.push56(delta.into(), size);
 
@@ -224,7 +258,10 @@ where T: Clone + Ord + Sub<Output = T> + Add<Output = T> + TryFrom<u64> + Into<u
     //     result
     // }
     pub fn read_diff_compress<T>(&self, mut index: usize) -> Vec<T>
-    where T: TryFrom<u64> + Add<Output = T> + Sub<Output = T> + Clone, <T as TryFrom<u64>>::Error: Debug {
+    where
+        T: TryFrom<u64> + Add<Output = T> + Sub<Output = T> + Clone,
+        <T as TryFrom<u64>>::Error: Debug,
+    {
         let t_size = size_of::<T>();
         let length = from!(usize, self.read56(index, 16));
         index += 16;
@@ -242,9 +279,9 @@ where T: Clone + Ord + Sub<Output = T> + Add<Output = T> + TryFrom<u64> + Into<u
             result.push(current.clone());
         }
         result
-
     }
     pub fn get_buffer(&self) -> &[u8] {
-        &self.buffer
+        let max_index = (self.index + 7) / 8;
+        &self.buffer[0..max_index]
     }
 }

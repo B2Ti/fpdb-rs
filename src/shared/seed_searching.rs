@@ -1,10 +1,9 @@
-use std::iter::Enumerate;
 use std::time::{SystemTime, UNIX_EPOCH};
-use std::{clone, io, u8};
+use std::{io, u8};
 
 const RESULT_PATH: &str = "database-results/";
 const THREAD_PATH: &str = "thread-$1/";
-const FILE_NAME: &str = "seeds_$1-$2.bin";
+const FILE_NAME: &str = "$3_$1-$2.bin";
 
 use crate::shared::{
     bitbuffer::BitVec,
@@ -138,19 +137,19 @@ pub struct SeedResults {
     pub cash50: Vec<u32>,
 }
 
-fn bitsize(x: u32) -> u32 {
-    if x == 0 {
-        1
-    } else {
-        let floor_log = x.ilog2();
-        if (x & (x - 1)) == 0 {
-            //perfect square
-            floor_log
-        } else {
-            floor_log + 1
-        }
-    }
-}
+// fn bitsize(x: u32) -> u32 {
+//     if x == 0 {
+//         1
+//     } else {
+//         let floor_log = x.ilog2();
+//         if (x & (x - 1)) == 0 {
+//             //perfect square
+//             floor_log
+//         } else {
+//             floor_log + 1
+//         }
+//     }
+// }
 
 impl SeedResults {
     pub fn new(seed: u32) -> Self {
@@ -210,14 +209,59 @@ impl SeedResults {
     //         current = val;
     //     }
     // }
-    pub fn write_to_file(&self, file: &mut CompressedFile) -> io::Result<()> {
+    pub fn write_to_file(&self, file: &mut CompressedFile, level: i32) -> io::Result<()> {
         let mut buffer = BitVec::new();
+        self.write_to_buffer(&mut buffer);
+        file.write_buffer(&buffer.get_buffer(), level)?;
+        Ok(())
+    }
+    pub fn write_to_buffer(&self, buffer: &mut BitVec) {
         buffer.push56(self.seed.into(), 32);
         buffer.diff_compress(&self.num_fbads);
         buffer.diff_compress(&self.num_bads);
         buffer.diff_compress(&self.cash50);
-        // file.write56(self.seed.into(), 32);
-        Ok(())
+        // for fbads in &self.num_fbads {
+        //     buffer.push56(fbads.clone().into(), 6);
+        // }
+        // for bads in &self.num_bads {
+        //     buffer.push56(bads.clone().into(), 6);
+        // }
+        // for cash50 in &self.cash50 {
+        //     buffer.push56(cash50.clone().into(), 21);
+        // }
+    }
+    pub fn write_cash(&self, cash: &mut BitVec) {
+        cash.push56(self.seed.into(), 32);
+        // cash.diff_compress(&self.cash50);
+        for cash50 in &self.cash50 {
+            cash.push56(cash50.clone().into(), 24);
+        }
+    }
+    pub fn write_cash_v(&self, cash: &mut Vec<u8>) {
+        cash.extend_from_slice(&self.seed.to_ne_bytes());
+        for cash50 in &self.cash50 {
+            cash.extend_from_slice(&cash50.clone().to_ne_bytes()[0..3]);
+        }
+    }
+    pub fn write_fbads(&self, fbads: &mut BitVec) {
+        fbads.push56(self.seed.into(), 32);
+        for nfbads in &self.num_fbads {
+            fbads.push56(nfbads.clone().into(), 8);
+        }
+    }
+    pub fn write_fbads_v(&self, fbads: &mut Vec<u8>) {
+        fbads.extend_from_slice(&self.seed.to_ne_bytes());
+        fbads.extend_from_slice(&self.num_fbads);
+    }
+    pub fn write_bads(&self, bads: &mut BitVec) {
+        bads.push56(self.seed.into(), 32);
+        for nbads in &self.num_bads {
+            bads.push56(nbads.clone().into(), 8);
+        }
+    }
+    pub fn write_bads_v(&self, bads: &mut Vec<u8>) {
+        bads.extend_from_slice(&self.seed.to_ne_bytes());
+        bads.extend_from_slice(&self.num_bads);
     }
 }
 
@@ -251,27 +295,27 @@ pub fn search_single_seed(
     results
 }
 
-#[derive(Clone)]
-struct BestSeed {
-    cash50: u64,
-    seed: u32,
-    round: u16,
-}
+// #[derive(Clone)]
+// struct BestSeed {
+//     cash50: u64,
+//     seed: u32,
+//     round: u16,
+// }
 
-fn compare_best_seeds(best_seeds: &mut [BestSeed], results: &SeedResults, start_round: u16) {
-    let mut total_cash: u64 = 0u64;
-    for (round_offset, cash) in results.cash50.iter().enumerate() {
-        let round = round_offset + usize::from(start_round);
-        let seed = results.seed;
-        best_seeds[round_offset].round = round.try_into().unwrap();
-        total_cash += u64::from(*cash); 
-        if best_seeds[round_offset].cash50 < total_cash {
-            best_seeds[round_offset].cash50 = total_cash;
-            best_seeds[round_offset].seed = seed;
-            println!("found seed: {seed} which has {total_cash} on round {round}")
-        }
-    }
-}
+// fn compare_best_seeds(best_seeds: &mut [BestSeed], results: &SeedResults, start_round: u16) {
+//     let mut total_cash: u64 = 0u64;
+//     for (round_offset, cash) in results.cash50.iter().enumerate() {
+//         let round = round_offset + usize::from(start_round);
+//         let seed = results.seed;
+//         best_seeds[round_offset].round = round.try_into().unwrap();
+//         total_cash += u64::from(*cash);
+//         if best_seeds[round_offset].cash50 < total_cash {
+//             best_seeds[round_offset].cash50 = total_cash;
+//             best_seeds[round_offset].seed = seed;
+//             // println!("found seed: {seed} which has {total_cash} on round {round}")
+//         }
+//     }
+// }
 
 pub fn search_seeds(arg: SeedSearchingArgument) -> io::Result<()> {
     std::fs::create_dir_all(format!(
@@ -290,25 +334,53 @@ pub fn search_seeds(arg: SeedSearchingArgument) -> io::Result<()> {
     let mut cache = ShuffleCache::new(arg.round_end.into(), arg.version_44, Some(&groups));
 
     for file_num in 0..arg.num_files {
-        let seed_begin = seeds_per_file * file_num;
-        let seed_end = seeds_per_file * (file_num + 1);
-        let fname = FILE_NAME.replace("$1", &format!("{}", seed_begin));
-        let file_name = format!(
+        let seed_begin = arg.seed_start + seeds_per_file * file_num;
+        let seed_end = arg.seed_start + seeds_per_file * (file_num + 1);
+        let fname = FILE_NAME
+            .replace("$1", &format!("{}", seed_begin))
+            .replace("$2", &format!("{}", seed_end));
+        let cash_name = format!(
             "{}{}{}",
             RESULT_PATH,
             THREAD_PATH.replace("$1", &format!("{}", arg.thread_index)),
-            fname.replace("$2", &format!("{}", seed_end))
+            fname.replace("$3", "cash")
         );
-        let mut file = CompressedFile::new(
-            file_name.as_str(),
-            FileMode::Write
-            // (arg.round_end - arg.round_start).into(),
-            // arg.fragment_size.try_into().unwrap(),
+        let bads_name = format!(
+            "{}{}{}",
+            RESULT_PATH,
+            THREAD_PATH.replace("$1", &format!("{}", arg.thread_index)),
+            fname.replace("$3", "bads")
         );
+        let fbads_name = format!(
+            "{}{}{}",
+            RESULT_PATH,
+            THREAD_PATH.replace("$1", &format!("{}", arg.thread_index)),
+            fname.replace("$3", "fbads")
+        );
+        let mut cash_file = CompressedFile::new(
+            cash_name.as_str(),
+            FileMode::Write, // (arg.round_end - arg.round_start).into(),
+                             // arg.fragment_size.try_into().unwrap(),
+        );
+        let mut bads_file = CompressedFile::new(
+            bads_name.as_str(),
+            FileMode::Write, // (arg.round_end - arg.round_start).into(),
+                             // arg.fragment_size.try_into().unwrap(),
+        );
+        let mut fbads_file = CompressedFile::new(
+            fbads_name.as_str(),
+            FileMode::Write, // (arg.round_end - arg.round_start).into(),
+                             // arg.fragment_size.try_into().unwrap(),
+        );
+        let mut cash_buffer = BitVec::new();
+        let mut fbads_buffer = BitVec::new();
+        let mut bads_buffer = BitVec::new();
+        // let mut fbads_buffer = Vec::new();
+        // let mut bads_buffer = Vec::new();
 
-        let mut best_seeds: Vec<BestSeed> = vec![BestSeed{
-            round: 0, seed: 0, cash50: 0
-        }; arg.round_end.into()];
+        // let mut best_seeds: Vec<BestSeed> = vec![BestSeed{
+        //     round: 0, seed: 0, cash50: 0
+        // }; arg.round_end.into()];
 
         for fragment in 0..arg.fragments_per_file {
             for seed in 0..arg.fragment_size {
@@ -320,19 +392,30 @@ pub fn search_seeds(arg: SeedSearchingArgument) -> io::Result<()> {
                     &mut cache,
                     &groups,
                 );
-                compare_best_seeds(&mut best_seeds, &results, arg.round_start);
-                // results.write_to_file(&mut file)?;
-                if arg.thread_index == 0 {
-                    let current_seed = arg.fragment_size * (fragment + 1) + seed_begin;
-                    let time_now = SystemTime::now()
-                        .duration_since(UNIX_EPOCH)
-                        .expect("?")
-                        .as_millis() as f64;
-                    let time_taken = (time_now - start_time) / 1000.0;
-                    display_progress(current_seed, time_taken, &arg);
-                }
+                // compare_best_seeds(&mut best_seeds, &results, arg.round_start);
+                results.write_cash(&mut cash_buffer);
+                results.write_fbads(&mut fbads_buffer);
+                results.write_bads(&mut bads_buffer);
             }
-            // file.flush(11)?;
+            if arg.thread_index == 0 {
+                let current_seed = arg.fragment_size * (fragment + 1) + seed_begin;
+                let time_now = SystemTime::now()
+                    .duration_since(UNIX_EPOCH)
+                    .expect("?")
+                    .as_millis() as f64;
+                let time_taken = (time_now - start_time) / 1000.0;
+                display_progress(current_seed, time_taken, &arg);
+                // let seed = best_seeds[500].seed;
+                // let cash = best_seeds[500].cash50 as f64 / 50.0;
+                // let round = best_seeds[500].round;
+                // println!("\nr{round}: {seed} = ${cash}")
+            }
+            cash_file.write_buffer(&cash_buffer.get_buffer(), 14)?;
+            cash_buffer.clear();
+            bads_file.write_buffer(&bads_buffer.get_buffer(), 14)?;
+            bads_buffer.clear();
+            fbads_file.write_buffer(&fbads_buffer.get_buffer(), 14)?;
+            fbads_buffer.clear();
         }
     }
     Ok(())
