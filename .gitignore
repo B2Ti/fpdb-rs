@@ -1,5 +1,6 @@
 .vscode/
 .mypy_cache/
+__pycache__/
 database-results/
 target/
 
@@ -7,6 +8,8 @@ target/
 *.out
 
 *.data
+*.data.old
+folded_stacks.txt
 results.json
-flamegraph.svg
+flamegraph*.svg
 zstd-dict

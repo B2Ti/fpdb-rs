@@ -1,6 +1,9 @@
-#![allow(dead_code)]
+
 pub const NUM_GROUPS: usize = 529;
+pub const NUM_GROUPS_U16: u16 = 529;
 pub const NUM_BOUNDS: usize = 5;
+pub const BAD_TYPE: u16 = 136;
+pub const FBAD_TYPE: u16 = 140;
 
 #[derive(Clone, Copy)]
 pub struct Group {
@@ -17,7 +20,24 @@ pub struct BoundlessGroup {
     pub count: u16,
 }
 
-pub const FREEPLAY_GROUPS: [Group; NUM_GROUPS] = [
+#[must_use] 
+pub fn make_groups_array(maximum_round: u16) -> Vec<bool> {
+    // let mut group_validity: Vec<bool> = Vec::with_capacity(NUM_GROUPS * maximum_round as usize);
+    let mut group_validity: Vec<bool> = vec![false; NUM_GROUPS * usize::from(maximum_round)];
+    for g in 0..NUM_GROUPS {
+        let group = FREEPLAY_GROUPS[g];
+        for round in 0..maximum_round {
+            let inbounds = group
+                .bounds
+                .chunks_exact(2)
+                .any(|e| (e[0] <= round.into()) && (i32::from(round) <= e[1]));
+            group_validity[usize::from(round) * NUM_GROUPS + g] = inbounds;
+        }
+    }
+    group_validity
+}
+
+pub static FREEPLAY_GROUPS: [Group; NUM_GROUPS] = [
     Group { score: 16.5, type_: 8, count: 15, bounds: [1, 13, -1, -1, -1, -1, -1, -1, -1, -1]},
     Group { score: 11.0, type_: 8, count: 10, bounds: [1, 10, -1, -1, -1, -1, -1, -1, -1, -1]},
     Group { score: 20.0, type_: 8, count: 20, bounds: [1, 10, -1, -1, -1, -1, -1, -1, -1, -1]},
@@ -549,7 +569,7 @@ pub const FREEPLAY_GROUPS: [Group; NUM_GROUPS] = [
     Group { score: 1.0, type_: 130, count: 100, bounds: [10005, 10005, -1, -1, -1, -1, -1, -1, -1, -1]}
 ];
 
-pub const BOUNDLESS_FREEPLAY_GROUPS: [BoundlessGroup; NUM_GROUPS] = [
+pub static BOUNDLESS_FREEPLAY_GROUPS: [BoundlessGroup; NUM_GROUPS] = [
     BoundlessGroup { score: 16.5, type_: 8, count: 15 },
     BoundlessGroup { score: 11.0, type_: 8, count: 10 },
     BoundlessGroup { score: 20.0, type_: 8, count: 20 },
