@@ -6,7 +6,7 @@ fn main() {
         thread_index: 0,
         seed_start: 0,
         fragment_size: 100,
-        fragments_per_file: 10,
+        fragments_per_file: 100,
         num_files: 3,
         round_start: 141,
         round_end: 1000,
@@ -14,16 +14,18 @@ fn main() {
     };
     let test_arg2 = SeedSearchingArgument {
         thread_index: 1,
-        seed_start: 3000,
+        seed_start: 30000,
         fragment_size: 100,
-        fragments_per_file: 10,
+        fragments_per_file: 100,
         num_files: 3,
         round_start: 141,
         round_end: 1000,
         version_44: false,
     };
-    seed_searching::search_seeds(test_arg1).unwrap();
+    let f = 0.055;
+    println!("{f:.6}");
+    seed_searching::search_seeds_old(test_arg1).unwrap();
     println!("\ndone it1");
-    seed_searching::search_seeds(test_arg2).unwrap();
+    seed_searching::search_seeds_old(test_arg2).unwrap();
     println!("\ndone it2");
 }

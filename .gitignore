@@ -9,3 +9,4 @@ target/
 *.data
 results.json
 flamegraph.svg
+zstd-dict

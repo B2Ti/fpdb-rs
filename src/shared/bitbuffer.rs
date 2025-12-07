@@ -13,7 +13,7 @@ fn bitsize(x: u32) -> u32 {
         1
     } else {
         let floor_log = x.ilog2();
-        if (x & (x - 1)) == 0 {
+        if x.is_power_of_two() {
             //perfect square
             floor_log
         } else {
@@ -77,8 +77,11 @@ impl BitVec {
         }
     }
     pub fn from_vec(buffer: Vec<u8>) -> Self {
-        let len  = buffer.len();
-        BitVec { buffer: buffer, index: 8 * len }
+        let len = buffer.len();
+        BitVec {
+            buffer: buffer,
+            index: 8 * len,
+        }
     }
     pub fn reserve(&mut self, additional: usize) {
         self.buffer.reserve(additional);
@@ -140,7 +143,7 @@ impl BitVec {
             self.buffer[index + i] += (current & mask) as u8;
         }
     }
-    pub fn read(&mut self, index: usize, bit_size: usize) -> Vec<u8> {
+    pub fn read(&mut self, index: usize, mut bit_size: usize) -> Vec<u8> {
         let mut result = vec![0; (bit_size + 7) / 8];
 
         let offset = index % 8;
@@ -153,6 +156,7 @@ impl BitVec {
             result[i - 1] = current_value as u8;
             current_value >>= 8;
             i += 1;
+            bit_size -= 8;
         }
         if current_value != 0 {
             result[i - 1] = current_value as u8;
@@ -164,31 +168,6 @@ impl BitVec {
         self.buffer.clear();
         self.index = 0;
     }
-    // pub fn diff_compress(&mut self, array: &[u8]) {
-    //     let DeltaCompression {
-    //         largest_increase,
-    //         largest_decrease,
-    //     } = get_deltas(&array);
-    //     let size = usize::from(
-    //         u8::try_from(bitsize((largest_increase + largest_decrease).into())).unwrap(),
-    //     );
-    //     let length = u16::try_from(array.len()).unwrap();
-    //     let mut current: i16 = array[0].into();
-
-    //     self.push56(length.into(), 16);
-    //     self.push56(size.try_into().unwrap(), 8);
-    //     self.push56(largest_decrease.into(), 8);
-    //     self.push56(current.try_into().unwrap(), 8);
-
-    //     for val_ in &array[1..] {
-    //         let val: i16 = (*val_).into();
-    //         let delta = u8::try_from(current - val + i16::from(largest_decrease)).unwrap();
-
-    //         self.push56(delta.into(), size);
-
-    //         current = val;
-    //     }
-    // }
     pub fn diff_compress<T>(&mut self, array: &[T])
     where
         T: Clone + Ord + Sub<Output = T> + Add<Output = T> + TryFrom<u64> + Into<u32> + Into<u64>,
@@ -234,29 +213,6 @@ impl BitVec {
             current = val.clone();
         }
     }
-    // pub fn read_diff_compress(&self, mut index: usize) -> Vec<u8> {
-    //     // let length = usize::try_from(self.read56(index, 16)).unwrap();
-    //     let length = from!(usize, self.read56(index, 16));
-    //     index += 16;
-    //     // let size = usize::try_from(self.read56(index + 16, 8)).unwrap();
-    //     let size = from!(usize, self.read56(index, 8));
-    //     index += 8;
-    //     // let offset = u8::try_from(self.read56(index, 8)).unwrap();
-    //     let offset = from!(u8, self.read56(index, 8));
-    //     index += 8;
-    //     // let mut current = u8::try_from(self.read56(index, 8)).unwrap();
-    //     let mut current = from!(u8, self.read56(index, 8));
-    //     index += 8;
-    //     let mut result = vec![current];
-    //     for _ in 0..length {
-    //         // let delta = u8::try_from(self.read56(index, size)).unwrap();
-    //         let delta = from!(u8, self.read56(index, size));
-    //         index += size;
-    //         current = current + delta - offset;
-    //         result.push(current);
-    //     }
-    //     result
-    // }
     pub fn read_diff_compress<T>(&self, mut index: usize) -> Vec<T>
     where
         T: TryFrom<u64> + Add<Output = T> + Sub<Output = T> + Clone,
@@ -285,3 +241,4 @@ impl BitVec {
         &self.buffer[0..max_index]
     }
 }
+

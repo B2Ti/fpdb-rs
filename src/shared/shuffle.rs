@@ -1,5 +1,5 @@
 use crate::shared::{bits_array::BitsArray, freeplay_groups::NUM_GROUPS};
-use std::pin::Pin;
+use std::{ops::Deref, pin::Pin};
 
 pub const MAX_COUNT: usize = 76;
 pub const R511END: u16 = 0xffff;
@@ -24,9 +24,10 @@ fn get_next_seed_bounded(rand: &mut u32, lo: i64, hi: i64) -> i64 {
         return hi;
     }
     if lo > hi {
-        return _get_next_seed_bounded(rand, hi, lo);
+        _get_next_seed_bounded(rand, hi, lo)
+    } else {
+        _get_next_seed_bounded(rand, lo, hi)
     }
-    _get_next_seed_bounded(rand, lo, hi)
 }
 
 pub struct ShuffleCacheEntry {
@@ -34,7 +35,7 @@ pub struct ShuffleCacheEntry {
     pub budget_mult: f32,
     pub array: [u16; NUM_GROUPS],
     pub r511_groups: [u16; MAX_COUNT],
-    pub validity_set: bool
+    pub validity_set: bool,
 }
 
 impl ShuffleCacheEntry {
@@ -44,45 +45,55 @@ impl ShuffleCacheEntry {
             budget_mult: 0.0,
             array: [0u16; NUM_GROUPS],
             r511_groups: [R511END; MAX_COUNT],
-            validity_set: false
+            validity_set: false,
         }
     }
-    pub fn new_from_seed(seed: u32, v44: bool, groups_array: Option<&BitsArray>) -> Self {
+    pub fn new_from_seed<T>(seed: u32, v44: bool, groups_array: Option<&T>) -> Self
+    where
+        T: Deref<Target = BitsArray>,
+    {
         let mut self_ = ShuffleCacheEntry::new();
         self_.set_seed(seed, v44, groups_array);
         self_
     }
-    pub fn set_seed(&mut self, seed: u32, v44: bool, groups_array: Option<&BitsArray>){
+    pub fn set_seed<T>(&mut self, seed: u32, v44: bool, _groups_array: Option<&T>)
+    where
+        T: Deref<Target = BitsArray>,
+    {
         if v44 {
-            self._set_seed_v44(seed, groups_array);
+            self._set_seed_v44(seed);
         } else {
-            self._set_seed(seed, groups_array);
+            self._set_seed(seed);
+        }
+        if let Some(groups_array) = _groups_array {
+            self.set_validity(groups_array);
         }
     }
-    fn _set_seed(&mut self, seed: u32, groups_array: Option<&BitsArray>) {
+    fn _set_seed(&mut self, seed: u32) {
         for i in 0..NUM_GROUPS {
             self.array[i] = i.try_into().unwrap();
         }
         self.seed = seed;
         let mut rand = seed;
         self.shuffle(&mut rand);
-        self.set_validity(groups_array);
         self.budget_mult = 1.5 - get_next_seed(&mut rand);
     }
-    fn _set_seed_v44(&mut self, seed: u32, groups_array: Option<&BitsArray>) {
+    fn _set_seed_v44(&mut self, seed: u32) {
         for i in 0..NUM_GROUPS {
             self.array[i] = i as u16;
         }
         self.seed = seed;
         let mut rand = seed;
         self.shuffle_v44(&mut rand);
-        self.set_validity(groups_array);
         rand = seed;
         self.budget_mult = 1.5 - get_next_seed(&mut rand);
     }
     fn shuffle(&mut self, rand: &mut u32) {
         for i in 0..NUM_GROUPS {
-            let index: usize = get_next_seed_bounded(rand, i.try_into().unwrap(), NUM_GROUPS.try_into().unwrap()).try_into().unwrap();
+            let index: usize =
+                get_next_seed_bounded(rand, i.try_into().unwrap(), NUM_GROUPS.try_into().unwrap())
+                    .try_into()
+                    .unwrap();
             let tmp = self.array[i];
             self.array[i] = self.array[index];
             self.array[index] = tmp;
@@ -97,18 +108,17 @@ impl ShuffleCacheEntry {
             self.array[index] = tmp;
         }
     }
-    fn set_validity(&mut self, _groups_array: Option<&BitsArray>) {
-        if _groups_array.is_none() {
-            return;
-        }
-        let groups_array = _groups_array.expect("UNREACHABLE");
+    fn set_validity<T>(&mut self, groups_array: &T)
+    where
+        T: Deref<Target = BitsArray>,
+    {
         let mut groups = 0;
         let offset = 512 * NUM_GROUPS;
         for i in 0..MAX_COUNT {
             self.r511_groups[i] = R511END;
         }
         for i in 0..NUM_GROUPS {
-            if 0 == groups_array.bit_get(offset + self.array[i] as usize){
+            if 0 == groups_array.bit_get(offset + usize::from(self.array[i])) {
                 continue;
             }
             if groups >= MAX_COUNT {
@@ -119,26 +129,69 @@ impl ShuffleCacheEntry {
         }
         self.validity_set = true;
     }
+    // fn set_validity(&mut self, _groups_array: Option<&BitsArray>) {
+    //     let Some(groups_array) = _groups_array else {
+    //         return;
+    //     };
+    //     let mut groups = 0;
+    //     let offset = 512 * NUM_GROUPS;
+    //     for i in 0..MAX_COUNT {
+    //         self.r511_groups[i] = R511END;
+    //     }
+    //     for i in 0..NUM_GROUPS {
+    //         if 0 == groups_array.bit_get(offset + usize::from(self.array[i])) {
+    //             continue;
+    //         }
+    //         if groups >= MAX_COUNT {
+    //             panic!("groups are out of bounds");
+    //         }
+    //         self.r511_groups[groups] = self.array[i];
+    //         groups += 1;
+    //     }
+    //     self.validity_set = true;
+    // }
+    // fn set_validity_arc(&mut self, groups_array: Arc<BitsArray>) {
+    //     let mut groups = 0;
+    //     let offset = 512 * NUM_GROUPS;
+    //     for i in 0..MAX_COUNT {
+    //         self.r511_groups[i] = R511END;
+    //     }
+    //     for i in 0..NUM_GROUPS {
+    //         if 0 == groups_array.bit_get(offset + usize::from(self.array[i])) {
+    //             continue;
+    //         }
+    //         if groups >= MAX_COUNT {
+    //             panic!("groups are out of bounds");
+    //         }
+    //         self.r511_groups[groups] = self.array[i];
+    //         groups += 1;
+    //     }
+    // }
 }
 
 pub struct ShuffleCache {
-    // cache: Vec<ShuffleCacheEntry>,
     cache: Pin<Box<[ShuffleCacheEntry]>>,
-    v44: bool
+    v44: bool,
 }
 
 impl ShuffleCache {
-    pub fn new(cache_size: usize, v44: bool, groups_array: Option<&BitsArray>) -> Self {
+    pub fn new<T>(cache_size: usize, v44: bool, groups_array: Option<&T>) -> Self
+    where
+        T: Deref<Target = BitsArray>,
+    {
         let cache_vec: Vec<ShuffleCacheEntry> = (0..cache_size)
             .map(|i| ShuffleCacheEntry::new_from_seed(i.try_into().unwrap(), v44, groups_array))
             .collect();
         ShuffleCache {
             cache: Box::into_pin(cache_vec.into_boxed_slice()),
-            v44
+            v44,
         }
     }
-    pub fn request(&mut self, seed: u32, groups_array: Option<&BitsArray>) -> &ShuffleCacheEntry {
-        let index = (seed as usize) % self.cache.len();
+    pub fn request<T>(&mut self, seed: u32, groups_array: Option<&T>) -> &ShuffleCacheEntry
+    where
+        T: Deref<Target = BitsArray>,
+    {
+        let index = usize::try_from(seed).unwrap() % self.cache.len();
         if self.cache[index].seed != seed {
             self.cache[index].set_seed(seed, self.v44, groups_array);
         }
