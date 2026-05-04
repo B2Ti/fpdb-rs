@@ -24,7 +24,7 @@ pub mod r511_cache {
         pub set: bool,
     }
     pub mod max_budget {
-        pub const BUDGET: f32 = 3_158_397.0;
+        pub const BUDGET: f64 = 3_158_397.0;
         pub const BADS: u8 = 41;
         pub const FBADS: u8 = 38;
         pub const CASH: u32 = 1_688_731;
@@ -34,7 +34,7 @@ pub mod r511_cache {
 pub struct ShuffleCacheEntry {
     pub r171_cache: r171_cache::Cache,
     pub r511_cache: r511_cache::Cache,
-    pub budget_mult: f32,
+    pub budget_mult: f64,
     pub seed: u32,
     pub groups: [u16; NUM_GROUPS],
 }
@@ -108,7 +108,11 @@ impl ShuffleCacheEntry {
             self.groups[usize::from(i)] = i;
         }
         shuffle_in_place(&mut seed, &mut self.groups);
-        self.budget_mult = 1.5f32 - get_next_seed(&mut seed);
+        self.budget_mult = (1.5f64 - f64::from(get_next_seed(&mut seed)));
+        self.r171_cache.groups = [CACHE_END; r171_cache::COUNT];
+        self.r511_cache.groups = [CACHE_END; r511_cache::COUNT];
+        self.r171_cache.set = false;
+        self.r511_cache.set = false;
     }
 }
 

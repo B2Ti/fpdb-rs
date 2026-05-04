@@ -91,7 +91,7 @@ class seeded_random:
     def _get_next_seed(self):
         self.seed = (self.seed * 0x41a7) % 0x7FFFFFFF
         value = self.seed / np.float32(0x7FFFFFFE)
-        return float(value)
+        return value
     def _get_next_seed_bounded(self, min_:int, max_:int):
         if min_ == max_:
             return max_
@@ -173,10 +173,11 @@ def process_rounds(seed:int, start:int, end:int, printall:bool, printtotal:bool)
         test_groups = list(range(529))
         shuffle_rand_in_place(test_groups, rand)
         if start > 1:
-            mult = np.float32(1.5) - np.float32(rand.get_next_seed())
-            if seed == 101 and start == 160:
-                print(mult)
-            budget = get_budget(start) * mult
+            mult = float(rand.get_next_seed())
+            # if seed == 101 and start == 160:
+            #     print(mult)
+            budget = get_budget(start)
+            budget = float(budget) - float(budget) * (mult - 0.5)
         else:
             budget = get_budget(start)
         original_budget = budget
@@ -199,7 +200,7 @@ def process_rounds(seed:int, start:int, end:int, printall:bool, printtotal:bool)
                     break
             else:
                 continue
-            score = np.float32(get_score(obj, start) if obj['score'] == 0 else obj['score'])
+            score = get_score(obj, start) if obj['score'] == 0 else obj['score']
             if score > budget: continue
             if i == 470:
                 pass
@@ -261,7 +262,7 @@ def err_test():
             max_error_percent = percent
             print(f"error: {max_error:.10f}, max % = {percent:.10f}, seed ({seed})")
 def main() -> None:
-    process_rounds(0, 141, 141, False, False)
+    process_rounds(40, 466, 466, False, False)
     parser = argparse.ArgumentParser()
     parser.add_argument("seed", type=int)
     parser.add_argument("start", type=int)

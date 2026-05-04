@@ -19,3 +19,7 @@ path = "src/database/main.rs"
 [[bin]]
 name = "reader"
 path = "src/reader/main.rs"
+
+[[bin]]
+name = "printer"
+path = "src/printer/main.rs"

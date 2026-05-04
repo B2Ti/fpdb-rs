@@ -1,32 +1,54 @@
-use std::{any::Any, sync::atomic::AtomicU64, thread::ScopedJoinHandle};
+use std::{any::Any, io, sync::{atomic::AtomicUsize, mpsc}, thread::{self, ScopedJoinHandle}};
 
-fn get_finished_index(threads: &Vec<Option<ScopedJoinHandle<()>>>) -> Option<usize> {
+fn spawn_stdin_channel() -> mpsc::Receiver<String> {
+    let (tx, rx) = mpsc::channel();
+    thread::spawn(move || loop {
+        let mut buffer = String::new();
+        io::stdin().read_line(&mut buffer).unwrap();
+        match tx.send(buffer) {
+            Ok(_) => (),
+            Err(mpsc::SendError(_)) => return,
+        }
+    });
+    rx
+}
+
+fn get_finished_index<T>(threads: &Vec<Option<ScopedJoinHandle<T>>>) -> Option<usize> {
     threads
         .iter()
-        .position(|thread: &Option<ScopedJoinHandle<()>>| {
-            thread
-                .as_ref()
-                .is_none_or(|x: &ScopedJoinHandle<()>| x.is_finished())
-        })
+        .position(|thread| thread.as_ref().is_none_or(|x| x.is_finished()))
 }
 
-fn is_finished(threads: &Vec<Option<ScopedJoinHandle<()>>>) -> bool {
-    threads.iter().all(|thread: &Option<ScopedJoinHandle<()>>| {
-        thread
-            .as_ref()
-            .is_none_or(|x: &ScopedJoinHandle<()>| x.is_finished())
-    })
+fn is_finished<T>(threads: &Vec<Option<ScopedJoinHandle<T>>>) -> bool {
+    threads
+        .iter()
+        .all(|thread| thread.as_ref().is_none_or(|x| x.is_finished()))
 }
 
-type ProgressReporter = fn(progress: &AtomicU64, time_start: std::time::Instant) -> ();
+fn wait_for_input(recv: &mpsc::Receiver<String>, sleep: std::time::Duration) {
+    loop {
+        match recv.try_recv() {
+            Err(mpsc::TryRecvError::Empty) => (),
+            _ => return,
+        }
+        thread::sleep(sleep);
+    }
+}
+
+type ProgressReporter = fn(
+    jobs_complete: &AtomicUsize, 
+    total_jobs: usize,
+    job_progress: &[AtomicUsize],
+    time_elapsed_sec: f64
+) -> ();
 
 ///
 /// # Errors
 /// Returns Err if the operation being targeted by the threads panics
-/// 
+///
 pub fn apply_threads<T>(
     nthreads: usize,
-    operation: fn(T, Option<&AtomicU64>) -> (),
+    operation: fn(arg: T, progress: &AtomicUsize) -> (),
     arguments: &[T],
     progress_reporter: Option<ProgressReporter>,
     // progress: Option<&AtomicU64>,
@@ -34,44 +56,46 @@ pub fn apply_threads<T>(
 where
     T: Send + Clone,
 {
-    let progress = if progress_reporter.is_some() {
-        Some(AtomicU64::new(0u64))
-    } else {
-        None
-    };
-    let progress = progress.as_ref();
+    //prevent fully spinlocking
+    let sleep = std::time::Duration::from_millis(10);
+    let recv = spawn_stdin_channel();
+    let mut time_elapsed = 0.0;
+    let jobs_complete = AtomicUsize::new(0);
+    let progress: Vec<_> = (0..nthreads).map(|_| AtomicUsize::new(0)).collect();
+    let mut last_tick = std::time::Instant::now();
     std::thread::scope(|spawner| {
-        let time_start = std::time::Instant::now();
-        //prevent fully spinlocking
-        let sleep = std::time::Duration::from_millis(10);
         let mut threads: Vec<Option<ScopedJoinHandle<()>>> = (0..nthreads).map(|_| None).collect();
         for arg in arguments {
             loop {
+                match recv.try_recv() {
+                    Ok(_) => wait_for_input(&recv, sleep),
+                    Err(_) => (),
+                }
+                let next_tick = std::time::Instant::now();
+                time_elapsed += next_tick.duration_since(last_tick).as_secs_f64();
+                last_tick = next_tick;
                 if let Some(idx) = get_finished_index(&threads) {
                     if let Some(thread) = threads[idx].take() {
                         thread.join()?;
                     }
                     let arg = arg.clone();
+                    let progress = &progress[idx];
                     threads[idx] = Some(spawner.spawn(|| {
                         operation(arg, progress);
                     }));
                     break;
                 }
                 progress_reporter.inspect(|reporter| {
-                    progress.inspect(|val| {
-                        reporter(val, time_start);
-                    });
+                    reporter(&jobs_complete, arguments.len(), &progress, time_elapsed);
                 });
-                std::thread::sleep(sleep);
+                thread::sleep(sleep);
             }
         }
         while !is_finished(&threads) {
             progress_reporter.inspect(|reporter| {
-                progress.inspect(|val| {
-                    reporter(val, time_start);
-                });
+                reporter(&jobs_complete, arguments.len(), &progress, time_elapsed);
             });
-            std::thread::sleep(sleep);
+            thread::sleep(sleep);
         }
         Ok(())
     })

@@ -2,7 +2,7 @@
 
 use std::{
     io,
-    sync::atomic::{AtomicU64, Ordering},
+    sync::atomic::{AtomicUsize, Ordering},
 };
 
 use zstd::{bulk::Compressor};
@@ -47,7 +47,7 @@ mod search_single_round {
         writers.bads.push4_le(BADS.into(), 1);
         writers.fbads.push4_le(FBADS.into(), 1);
     }
-    pub fn cache_511(entry: &ShuffleCacheEntry, writers: &mut Writers, mut budget: f32) {
+    pub fn cache_511(entry: &ShuffleCacheEntry, writers: &mut Writers, mut budget: f64) {
         use r511_cache::OFFSET;
         let mut cash: u32 = 0;
         let mut bads: u32 = 0;
@@ -58,8 +58,8 @@ mod search_single_round {
             }
             let index = u16::from(i) + OFFSET;
             let group = BOUNDLESS_FREEPLAY_GROUPS[usize::from(index)];
-            if (group.score <= budget) {
-                budget -= group.score;
+            if (f64::from(group.score) <= budget) {
+                budget -= f64::from(group.score);
                 cash += get_cash(group.type_) * u32::from(group.count);
                 if (group.type_ == BAD_TYPE) {
                     bads += u32::from(group.count);
@@ -72,7 +72,7 @@ mod search_single_round {
         writers.bads.push4_le(bads, 1);
         writers.fbads.push4_le(fbads, 1);
     }
-    pub fn cache_171(entry: &ShuffleCacheEntry, writers: &mut Writers, mut budget: f32) {
+    pub fn cache_171(entry: &ShuffleCacheEntry, writers: &mut Writers, mut budget: f64) {
         use r171_cache::OFFSET;
         let mut cash: u32 = 0;
         let mut bads: u32 = 0;
@@ -83,8 +83,8 @@ mod search_single_round {
             }
             let index = u16::from(i) + OFFSET;
             let group = BOUNDLESS_FREEPLAY_GROUPS[usize::from(index)];
-            if (group.score <= budget) {
-                budget -= group.score;
+            if (f64::from(group.score) <= budget) {
+                budget -= f64::from(group.score);
                 cash += get_cash(group.type_) * u32::from(group.count);
                 if (group.type_ == BAD_TYPE) {
                     bads += u32::from(group.count);
@@ -101,7 +101,7 @@ mod search_single_round {
         entry: &mut ShuffleCacheEntry,
         writers: &mut Writers,
         group_validity: &[bool],
-        mut budget: f32,
+        mut budget: f64,
         round: u16,
     ) {
         let caching_r511 = (511..=r511_cache::BOUND).contains(&round);
@@ -126,8 +126,8 @@ mod search_single_round {
                 round_cache_index += 1;
             }
             let group = BOUNDLESS_FREEPLAY_GROUPS[usize::from(index)];
-            if (group.score <= budget) {
-                budget -= group.score;
+            if (f64::from(group.score) <= budget) {
+                budget -= f64::from(group.score);
                 cash += get_cash(group.type_) * u32::from(group.count);
                 if (group.type_ == BAD_TYPE) {
                     bads += u32::from(group.count);
@@ -157,7 +157,7 @@ fn search_single_seed(
     use r511_cache::max_budget;
     for round in ROUND_START..ROUND_END {
         let entry = cache.request(seed + u32::from(round));
-        let budget = (f32::from(round) * 4000f32 - 225_000f32) * entry.budget_mult;
+        let budget = (f64::from(round) * 4000.0 - 225_000.0) * entry.budget_mult;
         if (511..=r511_cache::BOUND).contains(&round) && (budget >= max_budget::BUDGET) {
             search_single_round::unlimited_budget_511(writers);
         } else if (511..=r511_cache::BOUND).contains(&round) && (entry.r511_cache.set) {
@@ -176,7 +176,7 @@ fn search_single_seed(
 /// 
 pub fn search_seeds(
     group_validity: &[bool],
-    progress: Option<&AtomicU64>,
+    progress: &AtomicUsize,
     seed_start: u32,
     fragment_size: u32,
     num_fragments: u32,
@@ -205,6 +205,7 @@ pub fn search_seeds(
         )?,
     };
     let mut compressor = Compressor::new(12)?;
+    progress.store(0, Ordering::Relaxed);
     for i in 0..num_fragments {
         for j in 0..fragment_size {
             let seed = seed_start + i * fragment_size + j;
@@ -213,9 +214,7 @@ pub fn search_seeds(
         writers.cash.write_buffer(&mut compressor)?;
         writers.bads.write_buffer(&mut compressor)?;
         writers.fbads.write_buffer(&mut compressor)?;
-        progress.inspect(|p| {
-            p.fetch_add(fragment_size.into(), Ordering::Relaxed);
-        });
+        progress.fetch_add(fragment_size as usize, Ordering::Relaxed);
     }
     Ok(())
 }
