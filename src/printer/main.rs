@@ -1,9 +1,5 @@
-#[allow(unused_imports)]
-use fpdb_rs::shared::{freeplay_groups::{BAD_TYPE, BOUNDLESS_FREEPLAY_GROUPS, FBAD_TYPE, NUM_GROUPS, make_groups_array}, shuffle::ShuffleCacheEntry};
-
-use crate::u64ify::{BOUNDLESS_FREEPLAY_GROUPS64, ShuffleCacheEntry64};
-
-mod u64ify;
+#![allow(unused_imports)]
+use fpdb_rs::shared::{freeplay_groups::{BAD_TYPE, BOUNDLESS_FREEPLAY_GROUPS, FBAD_TYPE, NUM_GROUPS, make_groups_array}, shuffle::ShuffleCacheEntry, u64ify::{BOUNDLESS_FREEPLAY_GROUPS64, ShuffleCacheEntry64}};
 
 const BLOON_CASH: [u32; 18] = [
     0, 1, 2, 3, 4, 5, 6, 6, 6, 7, 7, 8, 95, 381, 1525, 6101, 381, 13346,

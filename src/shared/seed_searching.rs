@@ -9,7 +9,7 @@ use zstd::{bulk::Compressor};
 
 use crate::shared::{
     compressed_file::Writer,
-    shuffle::{ShuffleCache, r171_cache, r511_cache},
+    shuffle::{r171_cache, r511_cache}, u64ify::ShuffleCache64,
 };
 
 pub const ROUND_START: u16 = 141;
@@ -31,23 +31,24 @@ struct Writers {
 
 mod search_single_round {
     use crate::shared::{
-        freeplay_groups::{BAD_TYPE, BOUNDLESS_FREEPLAY_GROUPS, FBAD_TYPE, NUM_GROUPS},
-        seed_searching::{Writers, get_cash},
+        freeplay_groups::{BAD_TYPE, FBAD_TYPE, NUM_GROUPS},
+        seed_searching::get_cash,
         shuffle::{
-            CACHE_END, ShuffleCacheEntry, r171_cache,
+            CACHE_END, r171_cache,
             r511_cache::{
                 self,
                 max_budget::{BADS, CASH, FBADS},
             },
-        },
+        }, u64ify::{BOUNDLESS_FREEPLAY_GROUPS64, ShuffleCacheEntry64},
     };
 
-    pub fn unlimited_budget_511(writers: &mut Writers) {
-        writers.cash.push4_le(CASH, 4);
-        writers.bads.push4_le(BADS.into(), 1);
-        writers.fbads.push4_le(FBADS.into(), 1);
+    pub fn unlimited_budget_511() -> (u32, u32, u32) {
+        // writers.cash.push4_le(CASH, 4);
+        // writers.bads.push4_le(BADS.into(), 1);
+        // writers.fbads.push4_le(FBADS.into(), 1);
+        (CASH, BADS as u32, FBADS as u32)
     }
-    pub fn cache_511(entry: &ShuffleCacheEntry, writers: &mut Writers, mut budget: f64) {
+    pub fn cache_511(entry: &ShuffleCacheEntry64, mut budget: u64) -> (u32, u32, u32) {
         use r511_cache::OFFSET;
         let mut cash: u32 = 0;
         let mut bads: u32 = 0;
@@ -57,9 +58,9 @@ mod search_single_round {
                 break;
             }
             let index = u16::from(i) + OFFSET;
-            let group = BOUNDLESS_FREEPLAY_GROUPS[usize::from(index)];
-            if (f64::from(group.score) <= budget) {
-                budget -= f64::from(group.score);
+            let group = BOUNDLESS_FREEPLAY_GROUPS64[usize::from(index)];
+            if group.score <= budget {
+                budget -= group.score;
                 cash += get_cash(group.type_) * u32::from(group.count);
                 if (group.type_ == BAD_TYPE) {
                     bads += u32::from(group.count);
@@ -68,11 +69,12 @@ mod search_single_round {
                 }
             }
         }
-        writers.cash.push4_le(cash, 4);
-        writers.bads.push4_le(bads, 1);
-        writers.fbads.push4_le(fbads, 1);
+        // writers.cash.push4_le(cash, 4);
+        // writers.bads.push4_le(bads, 1);
+        // writers.fbads.push4_le(fbads, 1);
+        (cash, bads, fbads)
     }
-    pub fn cache_171(entry: &ShuffleCacheEntry, writers: &mut Writers, mut budget: f64) {
+    pub fn cache_171(entry: &ShuffleCacheEntry64, mut budget: u64) -> (u32, u32, u32) {
         use r171_cache::OFFSET;
         let mut cash: u32 = 0;
         let mut bads: u32 = 0;
@@ -82,9 +84,9 @@ mod search_single_round {
                 break;
             }
             let index = u16::from(i) + OFFSET;
-            let group = BOUNDLESS_FREEPLAY_GROUPS[usize::from(index)];
-            if (f64::from(group.score) <= budget) {
-                budget -= f64::from(group.score);
+            let group = BOUNDLESS_FREEPLAY_GROUPS64[usize::from(index)];
+            if group.score <= budget {
+                budget -= group.score;
                 cash += get_cash(group.type_) * u32::from(group.count);
                 if (group.type_ == BAD_TYPE) {
                     bads += u32::from(group.count);
@@ -93,19 +95,17 @@ mod search_single_round {
                 }
             }
         }
-        writers.cash.push4_le(cash, 4);
-        writers.bads.push4_le(bads, 1);
-        writers.fbads.push4_le(fbads, 1);
+        // writers.cash.push4_le(cash, 4);
+        // writers.bads.push4_le(bads, 1);
+        // writers.fbads.push4_le(fbads, 1);
+        (cash, bads, fbads)
     }
-    pub fn search(
-        entry: &mut ShuffleCacheEntry,
-        writers: &mut Writers,
+    pub fn set_cache_511(
+        entry: &mut ShuffleCacheEntry64,
         group_validity: &[bool],
-        mut budget: f64,
-        round: u16,
-    ) {
-        let caching_r511 = (511..=r511_cache::BOUND).contains(&round);
-        let caching_r171 = (171..=r171_cache::BOUND).contains(&round);
+        mut budget: u64,
+        round: u16
+    ) -> (u32, u32, u32) {
         let mut round_cache_index = 0;
         let offset = usize::from(round) * NUM_GROUPS;
         let mut cash: u32 = 0;
@@ -117,17 +117,11 @@ mod search_single_round {
             if (!unsafe {*gv_ptr.add(usize::from(index))}) {
                 continue;
             }
-            #[allow(clippy::cast_possible_truncation)]
-            if (caching_r511) {
-                entry.r511_cache.groups[round_cache_index] = (index - r511_cache::OFFSET) as u8;
-                round_cache_index += 1;
-            } else if (caching_r171) {
-                entry.r171_cache.groups[round_cache_index] = (index - r171_cache::OFFSET) as u8;
-                round_cache_index += 1;
-            }
-            let group = BOUNDLESS_FREEPLAY_GROUPS[usize::from(index)];
-            if (f64::from(group.score) <= budget) {
-                budget -= f64::from(group.score);
+            entry.r511_cache.groups[round_cache_index] = (index - r511_cache::OFFSET) as u8;
+            round_cache_index += 1;
+            let group = unsafe {*BOUNDLESS_FREEPLAY_GROUPS64.as_ptr().add(usize::from(index))};
+            if group.score <= budget {
+                budget -= group.score;
                 cash += get_cash(group.type_) * u32::from(group.count);
                 if (group.type_ == BAD_TYPE) {
                     bads += u32::from(group.count);
@@ -136,37 +130,114 @@ mod search_single_round {
                 }
             }
         }
-        if (caching_r511) {
-            entry.r511_cache.set = true;
+        entry.r511_cache.set = true;
+        // writers.cash.push4_le(cash, 4);
+        // writers.bads.push4_le(bads, 1);
+        // writers.fbads.push4_le(fbads, 1);
+        (cash, bads, fbads)
+    }
+    pub fn set_cache_171(
+        entry: &mut ShuffleCacheEntry64,
+        group_validity: &[bool],
+        mut budget: u64,
+        round: u16
+    ) -> (u32, u32, u32) {
+        let mut round_cache_index = 0;
+        let offset = usize::from(round) * NUM_GROUPS;
+        let mut cash: u32 = 0;
+        let mut bads: u32 = 0;
+        let mut fbads: u32 = 0;
+        //its like 1k it/s faster than bounds-checking
+        let gv_ptr = unsafe {group_validity.as_ptr().add(offset)};
+        for index in entry.groups {
+            if (!unsafe {*gv_ptr.add(usize::from(index))}) {
+                continue;
+            }
+            entry.r171_cache.groups[round_cache_index] = (index - r171_cache::OFFSET) as u8;
+            round_cache_index += 1;
+            let group = unsafe {*BOUNDLESS_FREEPLAY_GROUPS64.as_ptr().add(usize::from(index))};
+            if group.score <= budget {
+                budget -= group.score;
+                cash += get_cash(group.type_) * u32::from(group.count);
+                if (group.type_ == BAD_TYPE) {
+                    bads += u32::from(group.count);
+                } else if (group.type_ == FBAD_TYPE) {
+                    fbads += u32::from(group.count);
+                }
+            }
         }
-        if (caching_r171) {
-            entry.r171_cache.set = true;
+        entry.r171_cache.set = true;
+        // writers.cash.push4_le(cash, 4);
+        // writers.bads.push4_le(bads, 1);
+        // writers.fbads.push4_le(fbads, 1);
+        (cash, bads, fbads)
+    }
+    pub fn search(
+        entry: &ShuffleCacheEntry64,
+        // writers: &mut Writers,
+        group_validity: &[bool],
+        mut budget: u64,
+        round: u16,
+    ) -> (u32, u32, u32) {
+        let offset = usize::from(round) * NUM_GROUPS;
+        let mut cash: u32 = 0;
+        let mut bads: u32 = 0;
+        let mut fbads: u32 = 0;
+        //its like 1k it/s faster than bounds-checking
+        let gv_ptr = unsafe {group_validity.as_ptr().add(offset)};
+        for index in entry.groups {
+            if (!unsafe {*gv_ptr.add(usize::from(index))}) {
+                continue;
+            }
+            let group = unsafe {*BOUNDLESS_FREEPLAY_GROUPS64.as_ptr().add(usize::from(index))};
+            if group.score <= budget {
+                budget -= group.score;
+                cash += get_cash(group.type_) * u32::from(group.count);
+                if (group.type_ == BAD_TYPE) {
+                    bads += u32::from(group.count);
+                } else if (group.type_ == FBAD_TYPE) {
+                    fbads += u32::from(group.count);
+                }
+            }
         }
-        writers.cash.push4_le(cash, 4);
-        writers.bads.push4_le(bads, 1);
-        writers.fbads.push4_le(fbads, 1);
+        // writers.cash.push4_le(cash, 4);
+        // writers.bads.push4_le(bads, 1);
+        // writers.fbads.push4_le(fbads, 1);
+        (cash, bads, fbads)
     }
 }
 
 fn search_single_seed(
     writers: &mut Writers,
-    cache: &mut ShuffleCache,
+    cache: &mut ShuffleCache64,
     group_validity: &[bool],
     seed: u32,
 ) {
-    use r511_cache::max_budget;
+    use r511_cache::max_budget64;
     for round in ROUND_START..ROUND_END {
         let entry = cache.request(seed + u32::from(round));
-        let budget = (f64::from(round) * 4000.0 - 225_000.0) * entry.budget_mult;
-        if (511..=r511_cache::BOUND).contains(&round) && (budget >= max_budget::BUDGET) {
-            search_single_round::unlimited_budget_511(writers);
-        } else if (511..=r511_cache::BOUND).contains(&round) && (entry.r511_cache.set) {
-            search_single_round::cache_511(entry, writers, budget);
-        } else if (171..=r171_cache::BOUND).contains(&round) && (entry.r171_cache.set) {
-            search_single_round::cache_171(entry, writers, budget);
+        // let budget = (f64::from(round) * 4000.0 - 225_000.0) * entry.budget_mult;
+        let budget = entry.get_budget(round);
+        let (cash, bads, fbads) = if (511..=r511_cache::BOUND).contains(&round) {
+            if budget >= max_budget64::BUDGET {
+                search_single_round::unlimited_budget_511()
+            } else if entry.r511_cache.set {
+                search_single_round::cache_511(entry, budget)
+            } else {
+                search_single_round::set_cache_511(entry, group_validity, budget, round)
+            }
+        } else if (171..=r171_cache::BOUND).contains(&round) {
+            if entry.r171_cache.set {
+                search_single_round::cache_171(entry, budget)
+            } else {
+                search_single_round::set_cache_171(entry, group_validity, budget, round)
+            }
         } else {
-            search_single_round::search(entry, writers, group_validity, budget, round);
-        }
+            search_single_round::search(entry, group_validity, budget, round)
+        };
+        writers.cash.push4_le(cash, 4);
+        writers.bads.push4_le(bads, 1);
+        writers.fbads.push4_le(fbads, 1);
     }
 }
 
@@ -182,7 +253,7 @@ pub fn search_seeds(
     num_fragments: u32,
 ) -> io::Result<()> {
     let buffer_size = usize::from(ROUND_END - ROUND_START) * fragment_size as usize;
-    let mut cache = ShuffleCache::new(ROUND_END.into());
+    let mut cache = ShuffleCache64::new(ROUND_END.into());
     let seed_end = seed_start + fragment_size * num_fragments;
     let mut writers = Writers {
         cash: Writer::new(

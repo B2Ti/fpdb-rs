@@ -29,6 +29,12 @@ pub mod r511_cache {
         pub const FBADS: u8 = 38;
         pub const CASH: u32 = 1_688_731;
     }
+    pub mod max_budget64 {
+        pub const BUDGET: u64 = 31_583_970_000;
+        pub const BADS: u8 = 41;
+        pub const FBADS: u8 = 38;
+        pub const CASH: u32 = 1_688_731;
+    }
 }
 
 pub struct ShuffleCacheEntry {
@@ -113,6 +119,9 @@ impl ShuffleCacheEntry {
         self.r511_cache.groups = [CACHE_END; r511_cache::COUNT];
         self.r171_cache.set = false;
         self.r511_cache.set = false;
+    }
+    pub fn get_budget(&self, round: u16) -> f64 {
+        (f64::from(round) * 4000.0 - 225_000.0) * self.budget_mult
     }
 }
 

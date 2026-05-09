@@ -1,6 +1,8 @@
-use fpdb_rs::shared::{freeplay_groups::NUM_GROUPS, shuffle::{get_next_seed, shuffle_in_place}};
+use crate::shared::{freeplay_groups::NUM_GROUPS, shuffle::{CACHE_END, get_next_seed, r171_cache, r511_cache, shuffle_in_place}};
 
 pub struct ShuffleCacheEntry64 {
+    pub r171_cache: r171_cache::Cache,
+    pub r511_cache: r511_cache::Cache,
     pub budget_mult: f64,
     pub seed: u32,
     pub groups: [u16; NUM_GROUPS],
@@ -10,6 +12,14 @@ impl ShuffleCacheEntry64 {
     #[must_use]
     pub fn new(seed: u32) -> Self {
         let mut this = Self {
+            r171_cache: r171_cache::Cache {
+                groups: [CACHE_END; r171_cache::COUNT],
+                set: false,
+            },
+            r511_cache: r511_cache::Cache {
+                groups: [CACHE_END; r511_cache::COUNT],
+                set: false,
+            },
             budget_mult: 0.0,
             seed: seed,
             groups: [0; NUM_GROUPS],
@@ -26,6 +36,47 @@ impl ShuffleCacheEntry64 {
         }
         shuffle_in_place(&mut seed, &mut self.groups);
         self.budget_mult = 1.5f64 - f64::from(get_next_seed(&mut seed));
+        self.r171_cache.groups = [CACHE_END; r171_cache::COUNT];
+        self.r511_cache.groups = [CACHE_END; r511_cache::COUNT];
+        self.r171_cache.set = false;
+        self.r511_cache.set = false;
+    }
+    pub fn get_budget(&self, round: u16) -> u64 {
+        ((f64::from(round) * 4000.0 - 225_000.0) * self.budget_mult * 10_000.0) as u64
+    }
+}
+
+pub struct ShuffleCache64 {
+    cache: Box<[ShuffleCacheEntry64]>,
+}
+
+impl ShuffleCache64 {
+    ///
+    /// # Panics
+    /// If size cannot fit into a usize
+    ///
+    #[must_use]
+    pub fn new(size: u32) -> Self {
+        let mut cache: Vec<ShuffleCacheEntry64> =
+            Vec::with_capacity(size.try_into().expect("u32 cannot fit in usize"));
+        for i in 0..size {
+            cache.push(ShuffleCacheEntry64::new(i));
+        }
+        Self {
+            cache: cache.into_boxed_slice(),
+        }
+    }
+    /// 
+    /// # Panics
+    /// Panics if u32 cannot fit in a usize
+    /// 
+    pub fn request(&mut self, seed: u32) -> &mut ShuffleCacheEntry64 {
+        let seed_usize = usize::try_from(seed).expect("seed fits in usize");
+        let index: usize = seed_usize % self.cache.len();
+        if self.cache[index].seed != seed {
+            self.cache[index].set_seed(seed);
+        }
+        &mut self.cache[index]
     }
 }
 
