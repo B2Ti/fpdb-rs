@@ -1,0 +1,7147 @@
+[
+    {
+        "name": "Red x15 [1-13]",
+        "bloon": "Red",
+        "count": 15,
+        "score": 16.5,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 13
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Red x10 [1-10]",
+        "bloon": "Red",
+        "count": 10,
+        "score": 11,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 10
+            }
+        ],
+        "end": 2.8
+    },
+    {
+        "name": "Red x20 [1-10]",
+        "bloon": "Red",
+        "count": 20,
+        "score": 20,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 10
+            }
+        ],
+        "end": 17.5125
+    },
+    {
+        "name": "Red x25 [1-15]",
+        "bloon": "Red",
+        "count": 25,
+        "score": 27.500000000000004,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 15
+            }
+        ],
+        "end": 12
+    },
+    {
+        "name": "Red x20 [1-10]",
+        "bloon": "Red",
+        "count": 20,
+        "score": 20,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 10
+            }
+        ],
+        "end": 10.84
+    },
+    {
+        "name": "Red x18 [1-15]",
+        "bloon": "Red",
+        "count": 18,
+        "score": 18,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 15
+            }
+        ],
+        "end": 9.707
+    },
+    {
+        "name": "Red x5 [1-5]",
+        "bloon": "Red",
+        "count": 5,
+        "score": 5.5,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 5
+            }
+        ],
+        "end": 2.284
+    },
+    {
+        "name": "Red x10 [1-10]",
+        "bloon": "Red",
+        "count": 10,
+        "score": 11,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 10
+            }
+        ],
+        "end": 4.57
+    },
+    {
+        "name": "Red x10 [1-10]",
+        "bloon": "Red",
+        "count": 10,
+        "score": 10,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 10
+            }
+        ],
+        "end": 5.1
+    },
+    {
+        "name": "Red x31 [1-21]",
+        "bloon": "Red",
+        "count": 31,
+        "score": 31,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 21
+            }
+        ],
+        "end": 17.13
+    },
+    {
+        "name": "Red x20 [1-18]",
+        "bloon": "Red",
+        "count": 20,
+        "score": 36,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 18
+            }
+        ],
+        "end": 1.345
+    },
+    {
+        "name": "Red x35 [1-25]",
+        "bloon": "Red",
+        "count": 35,
+        "score": 35,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 25
+            }
+        ],
+        "end": 19
+    },
+    {
+        "name": "Red x15 [1-14]",
+        "bloon": "Red",
+        "count": 15,
+        "score": 16.5,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 14
+            }
+        ],
+        "end": 7
+    },
+    {
+        "name": "Red x100 [1-30]",
+        "bloon": "Red",
+        "count": 100,
+        "score": 110.00000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 30
+            }
+        ],
+        "end": 12
+    },
+    {
+        "name": "Red x20 [1-10]",
+        "bloon": "Red",
+        "count": 20,
+        "score": 16,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 10
+            }
+        ],
+        "end": 25
+    },
+    {
+        "name": "Red x10 [1-15]",
+        "bloon": "Red",
+        "count": 10,
+        "score": 11,
+        "bounds": [
+            {
+                "lowerBounds": 1,
+                "upperBounds": 15
+            }
+        ],
+        "end": 1.97
+    },
+    {
+        "name": "Blue x10 [2-11]",
+        "bloon": "Blue",
+        "count": 10,
+        "score": 22,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 11
+            }
+        ],
+        "end": 3.991
+    },
+    {
+        "name": "Blue x10 [2-11]",
+        "bloon": "Blue",
+        "count": 10,
+        "score": 22,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 11
+            }
+        ],
+        "end": 1.38
+    },
+    {
+        "name": "Blue x18 [2-19]",
+        "bloon": "Blue",
+        "count": 18,
+        "score": 39.6,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 19
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "Blue x60 [2-30]",
+        "bloon": "Blue",
+        "count": 60,
+        "score": 120,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 30
+            }
+        ],
+        "end": 35
+    },
+    {
+        "name": "Blue x22 [2-22]",
+        "bloon": "Blue",
+        "count": 22,
+        "score": 48.400000000000006,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 22
+            }
+        ],
+        "end": 3.987
+    },
+    {
+        "name": "Blue x15 [2-16]",
+        "bloon": "Blue",
+        "count": 15,
+        "score": 33,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 16
+            }
+        ],
+        "end": 6.07
+    },
+    {
+        "name": "Blue x5 [2-6]",
+        "bloon": "Blue",
+        "count": 5,
+        "score": 11,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 6
+            }
+        ],
+        "end": 2.248
+    },
+    {
+        "name": "Blue x12 [2-13]",
+        "bloon": "Blue",
+        "count": 12,
+        "score": 26.400000000000002,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 13
+            }
+        ],
+        "end": 5.13899
+    },
+    {
+        "name": "Blue x5 [2-6]",
+        "bloon": "Blue",
+        "count": 5,
+        "score": 11,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 6
+            }
+        ],
+        "end": 1.116667
+    },
+    {
+        "name": "Blue x20 [2-21]",
+        "bloon": "Blue",
+        "count": 20,
+        "score": 44,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 21
+            }
+        ],
+        "end": 9
+    },
+    {
+        "name": "Blue x10 [2-11]",
+        "bloon": "Blue",
+        "count": 10,
+        "score": 20,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 11
+            }
+        ],
+        "end": 5.13899
+    },
+    {
+        "name": "Blue x50 [2-26]",
+        "bloon": "Blue",
+        "count": 50,
+        "score": 100,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 26
+            }
+        ],
+        "end": 30
+    },
+    {
+        "name": "Blue x10 [2-11]",
+        "bloon": "Blue",
+        "count": 10,
+        "score": 22,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 11
+            }
+        ],
+        "end": 3.8
+    },
+    {
+        "name": "Blue x15 [2-16]",
+        "bloon": "Blue",
+        "count": 15,
+        "score": 30,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 16
+            }
+        ],
+        "end": 7.9
+    },
+    {
+        "name": "Blue x20 [2-21]",
+        "bloon": "Blue",
+        "count": 20,
+        "score": 40,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 21
+            }
+        ],
+        "end": 10.84
+    },
+    {
+        "name": "Blue x15 Long [2-16]",
+        "bloon": "Blue",
+        "count": 10,
+        "score": 16,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 16
+            }
+        ],
+        "end": 14
+    },
+    {
+        "name": "Blue x15 [2-16]",
+        "bloon": "Blue",
+        "count": 15,
+        "score": 30,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 16
+            }
+        ],
+        "end": 7.9
+    },
+    {
+        "name": "Blue x60 [2-30]",
+        "bloon": "Blue",
+        "count": 60,
+        "score": 132,
+        "bounds": [
+            {
+                "lowerBounds": 2,
+                "upperBounds": 30
+            }
+        ],
+        "end": 8
+    },
+    {
+        "name": "Green x20 [5-20]",
+        "bloon": "Green",
+        "count": 20,
+        "score": 60,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 20
+            }
+        ],
+        "end": 10.849
+    },
+    {
+        "name": "Green x2 [5-7]",
+        "bloon": "Green",
+        "count": 2,
+        "score": 6.6000000000000005,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 7
+            }
+        ],
+        "end": 0.57
+    },
+    {
+        "name": "Green x12 [5-17]",
+        "bloon": "Green",
+        "count": 12,
+        "score": 36,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 17
+            }
+        ],
+        "end": 6.281
+    },
+    {
+        "name": "Green x24 [5-17]",
+        "bloon": "Green",
+        "count": 12,
+        "score": 28.8,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 17
+            }
+        ],
+        "end": 15
+    },
+    {
+        "name": "Green x12 [5-17]",
+        "bloon": "Green",
+        "count": 12,
+        "score": 36,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 17
+            }
+        ],
+        "end": 10.6
+    },
+    {
+        "name": "Green x20 [5-20]",
+        "bloon": "Green",
+        "count": 20,
+        "score": 84,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 20
+            }
+        ],
+        "end": 1.8166667
+    },
+    {
+        "name": "Green x10 [5-15]",
+        "bloon": "Green",
+        "count": 10,
+        "score": 33,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 15
+            }
+        ],
+        "end": 2.8875
+    },
+    {
+        "name": "Green x5 [5-10]",
+        "bloon": "Green",
+        "count": 5,
+        "score": 16.5,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 10
+            }
+        ],
+        "end": 1.3874
+    },
+    {
+        "name": "Green x5 [5-10]",
+        "bloon": "Green",
+        "count": 5,
+        "score": 15,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 10
+            }
+        ],
+        "end": 4.95
+    },
+    {
+        "name": "Green x30 [5-25]",
+        "bloon": "Green",
+        "count": 30,
+        "score": 90,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 25
+            }
+        ],
+        "end": 18.95
+    },
+    {
+        "name": "Green x10 [5-15]",
+        "bloon": "Green",
+        "count": 10,
+        "score": 30,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 15
+            }
+        ],
+        "end": 5.13
+    },
+    {
+        "name": "Green x60 [5-32]",
+        "bloon": "Green",
+        "count": 60,
+        "score": 198.00000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 32
+            }
+        ],
+        "end": 25
+    },
+    {
+        "name": "Green x4 [5-9]",
+        "bloon": "Green",
+        "count": 4,
+        "score": 13.200000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 9
+            }
+        ],
+        "end": 1.71
+    },
+    {
+        "name": "Green x45 [5-28]",
+        "bloon": "Green",
+        "count": 45,
+        "score": 148.5,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 28
+            }
+        ],
+        "end": 7.3458333
+    },
+    {
+        "name": "Green x5 [5-10]",
+        "bloon": "Green",
+        "count": 5,
+        "score": 16.5,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 10
+            }
+        ],
+        "end": 1.116
+    },
+    {
+        "name": "Green x343 [5-40]",
+        "bloon": "Green",
+        "count": 343,
+        "score": 1131.9,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 40
+            }
+        ],
+        "end": 50
+    },
+    {
+        "name": "Green x23 [5-23]",
+        "bloon": "Green",
+        "count": 23,
+        "score": 55.2,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 23
+            }
+        ],
+        "end": 30
+    },
+    {
+        "name": "Green x20 [5-20]",
+        "bloon": "Green",
+        "count": 20,
+        "score": 60,
+        "bounds": [
+            {
+                "lowerBounds": 5,
+                "upperBounds": 20
+            }
+        ],
+        "end": 10.849
+    },
+    {
+        "name": "Yellow x5 [7-13]",
+        "bloon": "Yellow",
+        "count": 5,
+        "score": 22,
+        "bounds": [
+            {
+                "lowerBounds": 7,
+                "upperBounds": 13
+            }
+        ],
+        "end": 1.554
+    },
+    {
+        "name": "Yellow x10 [7-17]",
+        "bloon": "Yellow",
+        "count": 10,
+        "score": 32,
+        "bounds": [
+            {
+                "lowerBounds": 7,
+                "upperBounds": 17
+            }
+        ],
+        "end": 12
+    },
+    {
+        "name": "Yellow x5 [7-13]",
+        "bloon": "Yellow",
+        "count": 5,
+        "score": 20,
+        "bounds": [
+            {
+                "lowerBounds": 7,
+                "upperBounds": 13
+            }
+        ],
+        "end": 3.1166
+    },
+    {
+        "name": "Yellow x3 [7-10]",
+        "bloon": "Yellow",
+        "count": 3,
+        "score": 13.200000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 7,
+                "upperBounds": 10
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Yellow x4 [7-11]",
+        "bloon": "Yellow",
+        "count": 4,
+        "score": 17.6,
+        "bounds": [
+            {
+                "lowerBounds": 7,
+                "upperBounds": 11
+            }
+        ],
+        "end": 0.95
+    },
+    {
+        "name": "Yellow x45 [7-28]",
+        "bloon": "Yellow",
+        "count": 45,
+        "score": 198.00000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 7,
+                "upperBounds": 28
+            }
+        ],
+        "end": 7.725
+    },
+    {
+        "name": "Yellow x50 [7-32]",
+        "bloon": "Yellow",
+        "count": 50,
+        "score": 220.00000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 7,
+                "upperBounds": 32
+            }
+        ],
+        "end": 11
+    },
+    {
+        "name": "Yellow x8 [7-15]",
+        "bloon": "Yellow",
+        "count": 8,
+        "score": 35.2,
+        "bounds": [
+            {
+                "lowerBounds": 7,
+                "upperBounds": 15
+            }
+        ],
+        "end": 1.433333
+    },
+    {
+        "name": "Yellow x160 [7-39]",
+        "bloon": "Yellow",
+        "count": 160,
+        "score": 704,
+        "bounds": [
+            {
+                "lowerBounds": 7,
+                "upperBounds": 39
+            }
+        ],
+        "end": 36
+    },
+    {
+        "name": "Yellow x40 [7-22]",
+        "bloon": "Yellow",
+        "count": 40,
+        "score": 176,
+        "bounds": [
+            {
+                "lowerBounds": 7,
+                "upperBounds": 22
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "Yellow x4 [7-11]",
+        "bloon": "Yellow",
+        "count": 4,
+        "score": 16,
+        "bounds": [
+            {
+                "lowerBounds": 7,
+                "upperBounds": 11
+            }
+        ],
+        "end": 2.284
+    },
+    {
+        "name": "Pink x15 [10-20]",
+        "bloon": "Pink",
+        "count": 15,
+        "score": 75,
+        "bounds": [
+            {
+                "lowerBounds": 10,
+                "upperBounds": 20
+            }
+        ],
+        "end": 7.616667
+    },
+    {
+        "name": "Pink x4 [10-14]",
+        "bloon": "Pink",
+        "count": 4,
+        "score": 22,
+        "bounds": [
+            {
+                "lowerBounds": 10,
+                "upperBounds": 14
+            }
+        ],
+        "end": 1.4375
+    },
+    {
+        "name": "Pink x42 [10-33]",
+        "bloon": "Pink",
+        "count": 42,
+        "score": 210,
+        "bounds": [
+            {
+                "lowerBounds": 10,
+                "upperBounds": 33
+            }
+        ],
+        "end": 23.411
+    },
+    {
+        "name": "Pink x180 [10-40]",
+        "bloon": "Pink",
+        "count": 180,
+        "score": 990.0000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 10,
+                "upperBounds": 40
+            }
+        ],
+        "end": 35
+    },
+    {
+        "name": "Pink x40 [10-30]",
+        "bloon": "Pink",
+        "count": 40,
+        "score": 360,
+        "bounds": [
+            {
+                "lowerBounds": 10,
+                "upperBounds": 30
+            }
+        ],
+        "end": 1.5125
+    },
+    {
+        "name": "Pink x40 [10-30]",
+        "bloon": "Pink",
+        "count": 40,
+        "score": 360,
+        "bounds": [
+            {
+                "lowerBounds": 10,
+                "upperBounds": 30
+            }
+        ],
+        "end": 1.3458333
+    },
+    {
+        "name": "Pink x10 [10-18]",
+        "bloon": "Pink",
+        "count": 10,
+        "score": 50,
+        "bounds": [
+            {
+                "lowerBounds": 10,
+                "upperBounds": 18
+            }
+        ],
+        "end": 5.139
+    },
+    {
+        "name": "Pink x35 [10-27]",
+        "bloon": "Pink",
+        "count": 35,
+        "score": 192.50000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 10,
+                "upperBounds": 27
+            }
+        ],
+        "end": 6.9958334
+    },
+    {
+        "name": "Pink x60 [10-35]",
+        "bloon": "Pink",
+        "count": 60,
+        "score": 540,
+        "bounds": [
+            {
+                "lowerBounds": 10,
+                "upperBounds": 35
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Pink x5 [10-15]",
+        "bloon": "Pink",
+        "count": 5,
+        "score": 25,
+        "bounds": [
+            {
+                "lowerBounds": 10,
+                "upperBounds": 15
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "Black x8 [12-20]",
+        "bloon": "Black",
+        "count": 8,
+        "score": 88,
+        "bounds": [
+            {
+                "lowerBounds": 12,
+                "upperBounds": 20
+            }
+        ],
+        "end": 5.0852942
+    },
+    {
+        "name": "Black x6 [12-18]",
+        "bloon": "Black",
+        "count": 6,
+        "score": 66,
+        "bounds": [
+            {
+                "lowerBounds": 12,
+                "upperBounds": 18
+            }
+        ],
+        "end": 5.2458334
+    },
+    {
+        "name": "YellowRegrow x25 [12-33]",
+        "bloon": "YellowRegrow",
+        "count": 25,
+        "score": 110.00000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 12,
+                "upperBounds": 33
+            }
+        ],
+        "end": 14
+    },
+    {
+        "name": "YellowRegrow x5 [12-19]",
+        "bloon": "YellowRegrow",
+        "count": 5,
+        "score": 24.200000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 12,
+                "upperBounds": 19
+            }
+        ],
+        "end": 2.3333333
+    },
+    {
+        "name": "Black x25 [12-37]",
+        "bloon": "Black",
+        "count": 25,
+        "score": 302.5,
+        "bounds": [
+            {
+                "lowerBounds": 12,
+                "upperBounds": 37
+            }
+        ],
+        "end": 10.849
+    },
+    {
+        "name": "Black x7 [12-19]",
+        "bloon": "Black",
+        "count": 7,
+        "score": 84.7,
+        "bounds": [
+            {
+                "lowerBounds": 12,
+                "upperBounds": 19
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "Black x10 [12-22]",
+        "bloon": "Black",
+        "count": 10,
+        "score": 110,
+        "bounds": [
+            {
+                "lowerBounds": 12,
+                "upperBounds": 22
+            }
+        ],
+        "end": 5.139
+    },
+    {
+        "name": "YellowRegrow x15 [12-29]",
+        "bloon": "YellowRegrow",
+        "count": 15,
+        "score": 72.60000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 12,
+                "upperBounds": 29
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "YellowRegrow x12 [12-26]",
+        "bloon": "YellowRegrow",
+        "count": 12,
+        "score": 58.08000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 12,
+                "upperBounds": 26
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "PurpleRegrow x80 [14-35]",
+        "bloon": "PurpleRegrow",
+        "count": 80,
+        "score": 1064.8000000000002,
+        "bounds": [
+            {
+                "lowerBounds": 14,
+                "upperBounds": 35
+            }
+        ],
+        "end": 15
+    },
+    {
+        "name": "Purple x250 [14-35]",
+        "bloon": "Purple",
+        "count": 250,
+        "score": 3025.0000000000005,
+        "bounds": [
+            {
+                "lowerBounds": 14,
+                "upperBounds": 35
+            }
+        ],
+        "end": 40
+    },
+    {
+        "name": "Purple x1 [14-20]",
+        "bloon": "Purple",
+        "count": 1,
+        "score": 11,
+        "bounds": [
+            {
+                "lowerBounds": 14,
+                "upperBounds": 20
+            }
+        ],
+        "end": 0.1
+    },
+    {
+        "name": "PurpleRegrow x10 [14-30]",
+        "bloon": "PurpleRegrow",
+        "count": 10,
+        "score": 133.10000000000002,
+        "bounds": [
+            {
+                "lowerBounds": 14,
+                "upperBounds": 30
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Purple x10 [14-30]",
+        "bloon": "Purple",
+        "count": 10,
+        "score": 110,
+        "bounds": [
+            {
+                "lowerBounds": 14,
+                "upperBounds": 30
+            }
+        ],
+        "end": 6
+    },
+    {
+        "name": "PinkRegrow x40 [15-40]",
+        "bloon": "PinkRegrow",
+        "count": 40,
+        "score": 242.00000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 15,
+                "upperBounds": 40
+            }
+        ],
+        "end": 15
+    },
+    {
+        "name": "PinkRegrow x23 [15-43]",
+        "bloon": "PinkRegrow",
+        "count": 23,
+        "score": 139.15,
+        "bounds": [
+            {
+                "lowerBounds": 15,
+                "upperBounds": 43
+            }
+        ],
+        "end": 8.7
+    },
+    {
+        "name": "White x7 [16-23]",
+        "bloon": "White",
+        "count": 7,
+        "score": 84.7,
+        "bounds": [
+            {
+                "lowerBounds": 16,
+                "upperBounds": 23
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "WhiteRegrow x17 [16-30]",
+        "bloon": "WhiteRegrow",
+        "count": 17,
+        "score": 226.27000000000004,
+        "bounds": [
+            {
+                "lowerBounds": 16,
+                "upperBounds": 30
+            }
+        ],
+        "end": 3.5958333
+    },
+    {
+        "name": "White x25 [16-35]",
+        "bloon": "White",
+        "count": 25,
+        "score": 302.5,
+        "bounds": [
+            {
+                "lowerBounds": 16,
+                "upperBounds": 35
+            }
+        ],
+        "end": 10.033334
+    },
+    {
+        "name": "WhiteRegrow x25 [16-35]",
+        "bloon": "WhiteRegrow",
+        "count": 25,
+        "score": 332.7500000000001,
+        "bounds": [
+            {
+                "lowerBounds": 16,
+                "upperBounds": 35
+            }
+        ],
+        "end": 10.849
+    },
+    {
+        "name": "White x20 [16-32]",
+        "bloon": "White",
+        "count": 20,
+        "score": 220,
+        "bounds": [
+            {
+                "lowerBounds": 16,
+                "upperBounds": 32
+            }
+        ],
+        "end": 11
+    },
+    {
+        "name": "White x16 [16-29]",
+        "bloon": "White",
+        "count": 16,
+        "score": 176,
+        "bounds": [
+            {
+                "lowerBounds": 16,
+                "upperBounds": 29
+            }
+        ],
+        "end": 8
+    },
+    {
+        "name": "White x8 [16-24]",
+        "bloon": "White",
+        "count": 8,
+        "score": 88,
+        "bounds": [
+            {
+                "lowerBounds": 16,
+                "upperBounds": 24
+            }
+        ],
+        "end": 5.0852942
+    },
+    {
+        "name": "White x10 [16-26]",
+        "bloon": "White",
+        "count": 10,
+        "score": 110,
+        "bounds": [
+            {
+                "lowerBounds": 16,
+                "upperBounds": 26
+            }
+        ],
+        "end": 5.139
+    },
+    {
+        "name": "BlackRegrow x40 [18-45]",
+        "bloon": "BlackRegrow",
+        "count": 40,
+        "score": 532.4000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 18,
+                "upperBounds": 45
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "GreenCamo x1 [19-25]",
+        "bloon": "GreenCamo",
+        "count": 1,
+        "score": 3.3000000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 19,
+                "upperBounds": 25
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Lead x6 [20-26]",
+        "bloon": "Lead",
+        "count": 6,
+        "score": 138,
+        "bounds": [
+            {
+                "lowerBounds": 20,
+                "upperBounds": 26
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Lead x14 [20-34]",
+        "bloon": "Lead",
+        "count": 14,
+        "score": 322,
+        "bounds": [
+            {
+                "lowerBounds": 20,
+                "upperBounds": 34
+            }
+        ],
+        "end": 7.422999
+    },
+    {
+        "name": "RedCamo x20 [20-30]",
+        "bloon": "RedCamo",
+        "count": 20,
+        "score": 24.200000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 20,
+                "upperBounds": 30
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Lead x15 [20-35]",
+        "bloon": "Lead",
+        "count": 15,
+        "score": 345,
+        "bounds": [
+            {
+                "lowerBounds": 20,
+                "upperBounds": 35
+            }
+        ],
+        "end": 7.994
+    },
+    {
+        "name": "LeadRegrow x14 [20-34]",
+        "bloon": "LeadRegrow",
+        "count": 14,
+        "score": 354.2,
+        "bounds": [
+            {
+                "lowerBounds": 20,
+                "upperBounds": 34
+            }
+        ],
+        "end": 8.565
+    },
+    {
+        "name": "LeadRegrow x9 [20-29]",
+        "bloon": "LeadRegrow",
+        "count": 9,
+        "score": 182.16000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 20,
+                "upperBounds": 29
+            }
+        ],
+        "end": 13.070098
+    },
+    {
+        "name": "Black x30 [22-42]",
+        "bloon": "Black",
+        "count": 30,
+        "score": 363.00000000000006,
+        "bounds": [
+            {
+                "lowerBounds": 22,
+                "upperBounds": 42
+            }
+        ],
+        "end": 6.9958334
+    },
+    {
+        "name": "Black x60 [22-45]",
+        "bloon": "Black",
+        "count": 60,
+        "score": 726.0000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 22,
+                "upperBounds": 45
+            }
+        ],
+        "end": 18.770834
+    },
+    {
+        "name": "BlackRegrow x15 [22-27]",
+        "bloon": "BlackRegrow",
+        "count": 15,
+        "score": 181.50000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 22,
+                "upperBounds": 27
+            }
+        ],
+        "end": 9
+    },
+    {
+        "name": "GreenRegrowCamo x10 [24-35]",
+        "bloon": "GreenRegrowCamo",
+        "count": 10,
+        "score": 39.60000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 35
+            }
+        ],
+        "end": 1.3458333
+    },
+    {
+        "name": "Zebra x4 [24-28]",
+        "bloon": "Zebra",
+        "count": 4,
+        "score": 92,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 28
+            }
+        ],
+        "end": 3.426
+    },
+    {
+        "name": "Zebra x10 [24-34]",
+        "bloon": "Zebra",
+        "count": 10,
+        "score": 184,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 34
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "Zebra x100 [24-45]",
+        "bloon": "Zebra",
+        "count": 100,
+        "score": 2530,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 45
+            }
+        ],
+        "end": 32.358334
+    },
+    {
+        "name": "Zebra x6 [24-30]",
+        "bloon": "Zebra",
+        "count": 6,
+        "score": 110.4,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 30
+            }
+        ],
+        "end": 18.083334
+    },
+    {
+        "name": "Zebra x10 [24-34]",
+        "bloon": "Zebra",
+        "count": 10,
+        "score": 230,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 34
+            }
+        ],
+        "end": 5.139
+    },
+    {
+        "name": "Zebra x10 [24-34]",
+        "bloon": "Zebra",
+        "count": 10,
+        "score": 230,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 34
+            }
+        ],
+        "end": 6.281
+    },
+    {
+        "name": "GreenRegrowCamo x10 [24-35]",
+        "bloon": "GreenRegrowCamo",
+        "count": 10,
+        "score": 39.60000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 35
+            }
+        ],
+        "end": 1.3458333
+    },
+    {
+        "name": "ZebraRegrow x10 [24-34]",
+        "bloon": "ZebraRegrow",
+        "count": 10,
+        "score": 253,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 34
+            }
+        ],
+        "end": 7
+    },
+    {
+        "name": "ZebraRegrow x10 [24-34]",
+        "bloon": "ZebraRegrow",
+        "count": 10,
+        "score": 278.3,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 34
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Zebra x20 [24-35]",
+        "bloon": "Zebra",
+        "count": 20,
+        "score": 506.00000000000006,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 35
+            }
+        ],
+        "end": 3.5124998
+    },
+    {
+        "name": "ZebraRegrow x20 [24-35]",
+        "bloon": "ZebraRegrow",
+        "count": 20,
+        "score": 506,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 35
+            }
+        ],
+        "end": 10.849
+    },
+    {
+        "name": "Zebra x10 [24-34]",
+        "bloon": "Zebra",
+        "count": 10,
+        "score": 253.00000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 34
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Zebra x8 [24-32]",
+        "bloon": "Zebra",
+        "count": 8,
+        "score": 184,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 32
+            }
+        ],
+        "end": 5.0852942
+    },
+    {
+        "name": "ZebraRegrow x10 [24-34]",
+        "bloon": "ZebraRegrow",
+        "count": 10,
+        "score": 278.3,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 34
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "ZebraRegrow x2 [24-38]",
+        "bloon": "ZebraRegrow",
+        "count": 2,
+        "score": 50.6,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 38
+            }
+        ],
+        "end": 1.713
+    },
+    {
+        "name": "Zebra x60 [24-38]",
+        "bloon": "Zebra",
+        "count": 60,
+        "score": 1518.0000000000002,
+        "bounds": [
+            {
+                "lowerBounds": 24,
+                "upperBounds": 38
+            }
+        ],
+        "end": 27.358334
+    },
+    {
+        "name": "YellowCamo x13 [25-38]",
+        "bloon": "YellowCamo",
+        "count": 13,
+        "score": 57.2,
+        "bounds": [
+            {
+                "lowerBounds": 25,
+                "upperBounds": 38
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "LeadFortified x40 [25-65]",
+        "bloon": "LeadFortified",
+        "count": 40,
+        "score": 1144,
+        "bounds": [
+            {
+                "lowerBounds": 25,
+                "upperBounds": 65
+            }
+        ],
+        "end": 16.55899
+    },
+    {
+        "name": "LeadFortified x8 [25-33]",
+        "bloon": "LeadFortified",
+        "count": 8,
+        "score": 228.8,
+        "bounds": [
+            {
+                "lowerBounds": 25,
+                "upperBounds": 33
+            }
+        ],
+        "end": 3.997
+    },
+    {
+        "name": "LeadFortified x4 [25-29]",
+        "bloon": "LeadFortified",
+        "count": 4,
+        "score": 104,
+        "bounds": [
+            {
+                "lowerBounds": 25,
+                "upperBounds": 29
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "LeadFortified x14 [25-39]",
+        "bloon": "LeadFortified",
+        "count": 14,
+        "score": 364,
+        "bounds": [
+            {
+                "lowerBounds": 25,
+                "upperBounds": 39
+            }
+        ],
+        "end": 7.423
+    },
+    {
+        "name": "PurpleCamo x10 [25-35]",
+        "bloon": "PurpleCamo",
+        "count": 10,
+        "score": 133.10000000000002,
+        "bounds": [
+            {
+                "lowerBounds": 25,
+                "upperBounds": 35
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "Rainbow x10 [29-37]",
+        "bloon": "Rainbow",
+        "count": 10,
+        "score": 470,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 37
+            }
+        ],
+        "end": 5.1389
+    },
+    {
+        "name": "Rainbow x200 [29-70]",
+        "bloon": "Rainbow",
+        "count": 200,
+        "score": 10340,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 70
+            }
+        ],
+        "end": 40
+    },
+    {
+        "name": "Rainbow x18 [29-38]",
+        "bloon": "Rainbow",
+        "count": 18,
+        "score": 846,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 38
+            }
+        ],
+        "end": 9.707
+    },
+    {
+        "name": "Rainbow x40 [29-43]",
+        "bloon": "Rainbow",
+        "count": 40,
+        "score": 1880,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 43
+            }
+        ],
+        "end": 25.258333
+    },
+    {
+        "name": "Rainbow x70 [29-49]",
+        "bloon": "Rainbow",
+        "count": 70,
+        "score": 3619.0000000000005,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 49
+            }
+        ],
+        "end": 14.308
+    },
+    {
+        "name": "Rainbow x10 [29-37]",
+        "bloon": "Rainbow",
+        "count": 10,
+        "score": 470,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 37
+            }
+        ],
+        "end": 5.1389
+    },
+    {
+        "name": "Rainbow x150 [29-55]",
+        "bloon": "Rainbow",
+        "count": 150,
+        "score": 7050,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 55
+            }
+        ],
+        "end": 90
+    },
+    {
+        "name": "Rainbow x5 [29-34]",
+        "bloon": "Rainbow",
+        "count": 5,
+        "score": 258.5,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 34
+            }
+        ],
+        "end": 2.284
+    },
+    {
+        "name": "RainbowRegrow x2 [29-38]",
+        "bloon": "RainbowRegrow",
+        "count": 2,
+        "score": 82.72000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 38
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Rainbow x10 [29-37]",
+        "bloon": "Rainbow",
+        "count": 10,
+        "score": 470,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 37
+            }
+        ],
+        "end": 5.139
+    },
+    {
+        "name": "Rainbow x25 [29-39]",
+        "bloon": "Rainbow",
+        "count": 25,
+        "score": 1175,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 39
+            }
+        ],
+        "end": 13.70399
+    },
+    {
+        "name": "Rainbow x25 [29-39]",
+        "bloon": "Rainbow",
+        "count": 25,
+        "score": 1175,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 39
+            }
+        ],
+        "end": 13.704
+    },
+    {
+        "name": "Rainbow x40 [29-43]",
+        "bloon": "Rainbow",
+        "count": 40,
+        "score": 1880,
+        "bounds": [
+            {
+                "lowerBounds": 29,
+                "upperBounds": 43
+            }
+        ],
+        "end": 20
+    },
+    {
+        "name": "LeadRegrow x75 [30-60]",
+        "bloon": "LeadRegrow",
+        "count": 75,
+        "score": 1897.5,
+        "bounds": [
+            {
+                "lowerBounds": 30,
+                "upperBounds": 60
+            }
+        ],
+        "end": 42.254
+    },
+    {
+        "name": "PinkCamo x70 [30-40]",
+        "bloon": "PinkCamo",
+        "count": 70,
+        "score": 423.50000000000006,
+        "bounds": [
+            {
+                "lowerBounds": 30,
+                "upperBounds": 40
+            }
+        ],
+        "end": 18.14583
+    },
+    {
+        "name": "PurpleRegrowCamo x30 [30-45]",
+        "bloon": "PurpleRegrowCamo",
+        "count": 30,
+        "score": 396.0000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 30,
+                "upperBounds": 45
+            }
+        ],
+        "end": 15
+    },
+    {
+        "name": "WhiteRegrowCamo x120 [30-45]",
+        "bloon": "WhiteRegrowCamo",
+        "count": 120,
+        "score": 1742.4000000000005,
+        "bounds": [
+            {
+                "lowerBounds": 30,
+                "upperBounds": 45
+            }
+        ],
+        "end": 38
+    },
+    {
+        "name": "RainbowCamo x5 [30-40]",
+        "bloon": "RainbowCamo",
+        "count": 5,
+        "score": 206.8,
+        "bounds": [
+            {
+                "lowerBounds": 30,
+                "upperBounds": 40
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "CeramicCamo x10 [33-43]",
+        "bloon": "CeramicCamo",
+        "count": 10,
+        "score": 1258.4,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 43
+            }
+        ],
+        "end": 1.470833
+    },
+    {
+        "name": "CeramicCamo x40 [33-50]",
+        "bloon": "CeramicCamo",
+        "count": 40,
+        "score": 4576,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 50
+            }
+        ],
+        "end": 25
+    },
+    {
+        "name": "CeramicRegrow x5 [33-38]",
+        "bloon": "CeramicRegrow",
+        "count": 5,
+        "score": 629.2,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 38
+            }
+        ],
+        "end": 2.2839
+    },
+    {
+        "name": "Ceramic x10 [33-43]",
+        "bloon": "Ceramic",
+        "count": 10,
+        "score": 1144,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 43
+            }
+        ],
+        "end": 1.16375
+    },
+    {
+        "name": "Ceramic x18 [33-45]",
+        "bloon": "Ceramic",
+        "count": 18,
+        "score": 2059.2000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 45
+            }
+        ],
+        "end": 6.537
+    },
+    {
+        "name": "Ceramic x5 [33-38]",
+        "bloon": "Ceramic",
+        "count": 5,
+        "score": 572,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 38
+            }
+        ],
+        "end": 2.2844
+    },
+    {
+        "name": "Ceramic x2 [33-35]",
+        "bloon": "Ceramic",
+        "count": 2,
+        "score": 166.4,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 35
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Ceramic x50 [33-55]",
+        "bloon": "Ceramic",
+        "count": 50,
+        "score": 5720.000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 55
+            }
+        ],
+        "end": 20
+    },
+    {
+        "name": "CeramicRegrow x50 [33-55]",
+        "bloon": "CeramicRegrow",
+        "count": 50,
+        "score": 6292.000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 55
+            }
+        ],
+        "end": 10.849
+    },
+    {
+        "name": "CeramicCamo x50 [33-55]",
+        "bloon": "CeramicCamo",
+        "count": 50,
+        "score": 5720,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 55
+            }
+        ],
+        "end": 25
+    },
+    {
+        "name": "Ceramic x75 [33-99]",
+        "bloon": "Ceramic",
+        "count": 75,
+        "score": 14040,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 99
+            }
+        ],
+        "end": 1.1666
+    },
+    {
+        "name": "Ceramic x15 [33-45]",
+        "bloon": "Ceramic",
+        "count": 15,
+        "score": 1560,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 45
+            }
+        ],
+        "end": 11
+    },
+    {
+        "name": "WhiteCamo x7 [33-45]",
+        "bloon": "WhiteCamo",
+        "count": 7,
+        "score": 93.17000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 45
+            }
+        ],
+        "end": 1.5916667
+    },
+    {
+        "name": "Ceramic x30 [33-51]",
+        "bloon": "Ceramic",
+        "count": 30,
+        "score": 3120,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 51
+            }
+        ],
+        "end": 16.55
+    },
+    {
+        "name": "Ceramic x20 [33-46]",
+        "bloon": "Ceramic",
+        "count": 20,
+        "score": 2080,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 46
+            }
+        ],
+        "end": 10.849
+    },
+    {
+        "name": "CeramicCamo x20 [33-46]",
+        "bloon": "CeramicCamo",
+        "count": 20,
+        "score": 2288,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 46
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "CeramicRegrow x10 [33-43]",
+        "bloon": "CeramicRegrow",
+        "count": 10,
+        "score": 1258.4,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 43
+            }
+        ],
+        "end": 1.4708
+    },
+    {
+        "name": "RainbowRegrow x6 [33-40]",
+        "bloon": "RainbowRegrow",
+        "count": 6,
+        "score": 310.20000000000005,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 40
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Ceramic x7 [33-40]",
+        "bloon": "Ceramic",
+        "count": 7,
+        "score": 728,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 40
+            }
+        ],
+        "end": 5.71
+    },
+    {
+        "name": "Ceramic x15 [33-48]",
+        "bloon": "Ceramic",
+        "count": 15,
+        "score": 2808,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 48
+            }
+        ],
+        "end": 0.90833
+    },
+    {
+        "name": "Ceramic x35 [33-51]",
+        "bloon": "Ceramic",
+        "count": 35,
+        "score": 3640,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 51
+            }
+        ],
+        "end": 19.414
+    },
+    {
+        "name": "Ceramic x12 [33-45]",
+        "bloon": "Ceramic",
+        "count": 12,
+        "score": 1248,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 45
+            }
+        ],
+        "end": 6.281
+    },
+    {
+        "name": "Ceramic x40 [33-99]",
+        "bloon": "Ceramic",
+        "count": 40,
+        "score": 7488,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 99
+            }
+        ],
+        "end": 0.2
+    },
+    {
+        "name": "Ceramic x42 [33-99]",
+        "bloon": "Ceramic",
+        "count": 42,
+        "score": 7862.400000000001,
+        "bounds": [
+            {
+                "lowerBounds": 33,
+                "upperBounds": 99
+            }
+        ],
+        "end": 0.2
+    },
+    {
+        "name": "LeadCamo x5 [35-45]",
+        "bloon": "LeadCamo",
+        "count": 50,
+        "score": 1391.5,
+        "bounds": [
+            {
+                "lowerBounds": 35,
+                "upperBounds": 45
+            }
+        ],
+        "end": 7.45096
+    },
+    {
+        "name": "PinkCamo x80 [35-40]",
+        "bloon": "PinkCamo",
+        "count": 80,
+        "score": 484.00000000000006,
+        "bounds": [
+            {
+                "lowerBounds": 35,
+                "upperBounds": 40
+            }
+        ],
+        "end": 35
+    },
+    {
+        "name": "RainbowCamo x40 [35-50]",
+        "bloon": "RainbowCamo",
+        "count": 40,
+        "score": 2274.8,
+        "bounds": [
+            {
+                "lowerBounds": 35,
+                "upperBounds": 50
+            }
+        ],
+        "end": 12
+    },
+    {
+        "name": "CeramicFortified x100 [38-80]",
+        "bloon": "CeramicFortified",
+        "count": 100,
+        "score": 12540.000000000002,
+        "bounds": [
+            {
+                "lowerBounds": 38,
+                "upperBounds": 80
+            }
+        ],
+        "end": 30
+    },
+    {
+        "name": "CeramicFortified x6 [38-44]",
+        "bloon": "CeramicFortified",
+        "count": 6,
+        "score": 547.2,
+        "bounds": [
+            {
+                "lowerBounds": 38,
+                "upperBounds": 44
+            }
+        ],
+        "end": 7
+    },
+    {
+        "name": "CeramicFortified x10 [38-48]",
+        "bloon": "CeramicFortified",
+        "count": 10,
+        "score": 912,
+        "bounds": [
+            {
+                "lowerBounds": 38,
+                "upperBounds": 48
+            }
+        ],
+        "end": 20
+    },
+    {
+        "name": "CeramicFortified x3 [38-41]",
+        "bloon": "CeramicFortified",
+        "count": 3,
+        "score": 273.6,
+        "bounds": [
+            {
+                "lowerBounds": 38,
+                "upperBounds": 41
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "CeramicFortified x40 [38-45]",
+        "bloon": "CeramicFortified",
+        "count": 40,
+        "score": 4560,
+        "bounds": [
+            {
+                "lowerBounds": 38,
+                "upperBounds": 45
+            }
+        ],
+        "end": 30
+    },
+    {
+        "name": "CeramicFortified x60 [38-51]",
+        "bloon": "CeramicFortified",
+        "count": 60,
+        "score": 7524.000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 38,
+                "upperBounds": 51
+            }
+        ],
+        "end": 27.525
+    },
+    {
+        "name": "RainbowRegrow x10 [40-50]",
+        "bloon": "RainbowRegrow",
+        "count": 10,
+        "score": 517,
+        "bounds": [
+            {
+                "lowerBounds": 40,
+                "upperBounds": 50
+            }
+        ],
+        "end": 5.1389
+    },
+    {
+        "name": "PurpleRegrowCamo x500 [40-55]",
+        "bloon": "PurpleRegrowCamo",
+        "count": 500,
+        "score": 11880.000000000004,
+        "bounds": [
+            {
+                "lowerBounds": 40,
+                "upperBounds": 55
+            }
+        ],
+        "end": 30
+    },
+    {
+        "name": "LeadCamo x50 [40-60]",
+        "bloon": "LeadCamo",
+        "count": 50,
+        "score": 1391.5,
+        "bounds": [
+            {
+                "lowerBounds": 40,
+                "upperBounds": 60
+            }
+        ],
+        "end": 7.45096
+    },
+    {
+        "name": "RainbowRegrow x10 [40-50]",
+        "bloon": "RainbowRegrow",
+        "count": 10,
+        "score": 517,
+        "bounds": [
+            {
+                "lowerBounds": 40,
+                "upperBounds": 50
+            }
+        ],
+        "end": 5.13899
+    },
+    {
+        "name": "RainbowRegrowCamo x15 [40-55]",
+        "bloon": "RainbowRegrowCamo",
+        "count": 15,
+        "score": 846.0000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 40,
+                "upperBounds": 55
+            }
+        ],
+        "end": 7.994
+    },
+    {
+        "name": "Moab x1 [41-51]",
+        "bloon": "Moab",
+        "count": 1,
+        "score": 616,
+        "bounds": [
+            {
+                "lowerBounds": 41,
+                "upperBounds": 51
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x1 [41-61]",
+        "bloon": "Moab",
+        "count": 1,
+        "score": 616,
+        "bounds": [
+            {
+                "lowerBounds": 41,
+                "upperBounds": 61
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x1 [41-51]",
+        "bloon": "Moab",
+        "count": 1,
+        "score": 616,
+        "bounds": [
+            {
+                "lowerBounds": 41,
+                "upperBounds": 51
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x1 [41-61]",
+        "bloon": "Moab",
+        "count": 1,
+        "score": 616,
+        "bounds": [
+            {
+                "lowerBounds": 41,
+                "upperBounds": 61
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x1 [41-61]",
+        "bloon": "Moab",
+        "count": 1,
+        "score": 616,
+        "bounds": [
+            {
+                "lowerBounds": 41,
+                "upperBounds": 61
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x2 [43-99]",
+        "bloon": "Moab",
+        "count": 2,
+        "score": 1232,
+        "bounds": [
+            {
+                "lowerBounds": 43,
+                "upperBounds": 99
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Moab x2 [43-71]",
+        "bloon": "Moab",
+        "count": 2,
+        "score": 985.6,
+        "bounds": [
+            {
+                "lowerBounds": 43,
+                "upperBounds": 71
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Moab x2 [43-61]",
+        "bloon": "Moab",
+        "count": 2,
+        "score": 985.6,
+        "bounds": [
+            {
+                "lowerBounds": 43,
+                "upperBounds": 61
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "Moab x2 [43-51]",
+        "bloon": "Moab",
+        "count": 2,
+        "score": 985.6,
+        "bounds": [
+            {
+                "lowerBounds": 43,
+                "upperBounds": 51
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "Moab x3 [44-74]",
+        "bloon": "Moab",
+        "count": 3,
+        "score": 1478.4,
+        "bounds": [
+            {
+                "lowerBounds": 44,
+                "upperBounds": 74
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "Moab x4 [45-65]",
+        "bloon": "Moab",
+        "count": 4,
+        "score": 1971.2,
+        "bounds": [
+            {
+                "lowerBounds": 45,
+                "upperBounds": 65
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x4 [45-99]",
+        "bloon": "Moab",
+        "count": 4,
+        "score": 2464,
+        "bounds": [
+            {
+                "lowerBounds": 45,
+                "upperBounds": 99
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "CeramicRegrow x38 [45-55]",
+        "bloon": "CeramicRegrow",
+        "count": 38,
+        "score": 4347.2,
+        "bounds": [
+            {
+                "lowerBounds": 45,
+                "upperBounds": 55
+            }
+        ],
+        "end": 21.697998
+    },
+    {
+        "name": "CeramicRegrow x10 [45-65]",
+        "bloon": "CeramicRegrow",
+        "count": 10,
+        "score": 1144,
+        "bounds": [
+            {
+                "lowerBounds": 45,
+                "upperBounds": 65
+            }
+        ],
+        "end": 8
+    },
+    {
+        "name": "Moab x4 [45-75]",
+        "bloon": "Moab",
+        "count": 4,
+        "score": 2464,
+        "bounds": [
+            {
+                "lowerBounds": 45,
+                "upperBounds": 75
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "Moab x4 [45-85]",
+        "bloon": "Moab",
+        "count": 4,
+        "score": 1971.2,
+        "bounds": [
+            {
+                "lowerBounds": 45,
+                "upperBounds": 85
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x4 [45-95]",
+        "bloon": "Moab",
+        "count": 4,
+        "score": 2464,
+        "bounds": [
+            {
+                "lowerBounds": 45,
+                "upperBounds": 95
+            }
+        ],
+        "end": 2.2839
+    },
+    {
+        "name": "CeramicCamo x28 [45-65]",
+        "bloon": "CeramicCamo",
+        "count": 28,
+        "score": 3203.2000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 45,
+                "upperBounds": 65
+            }
+        ],
+        "end": 15.4169
+    },
+    {
+        "name": "Moab x5 [46-56]",
+        "bloon": "Moab",
+        "count": 5,
+        "score": 2464,
+        "bounds": [
+            {
+                "lowerBounds": 46,
+                "upperBounds": 56
+            }
+        ],
+        "end": 14
+    },
+    {
+        "name": "MoabFortified x1 [46-99]",
+        "bloon": "MoabFortified",
+        "count": 1,
+        "score": 856,
+        "bounds": [
+            {
+                "lowerBounds": 46,
+                "upperBounds": 99
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Moab x6 [47-99]",
+        "bloon": "Moab",
+        "count": 6,
+        "score": 3696,
+        "bounds": [
+            {
+                "lowerBounds": 47,
+                "upperBounds": 99
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "ZebraRegrow x150 [48-65]",
+        "bloon": "ZebraRegrow",
+        "count": 150,
+        "score": 4174.5,
+        "bounds": [
+            {
+                "lowerBounds": 48,
+                "upperBounds": 65
+            }
+        ],
+        "end": 20
+    },
+    {
+        "name": "Moab x7 [48-99]",
+        "bloon": "Moab",
+        "count": 7,
+        "score": 4743.200000000001,
+        "bounds": [
+            {
+                "lowerBounds": 48,
+                "upperBounds": 99
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "MoabFortified x2 [48-68]",
+        "bloon": "MoabFortified",
+        "count": 2,
+        "score": 1369.6000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 48,
+                "upperBounds": 68
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "LeadRegrowFortifiedCamo x50 [49-75]",
+        "bloon": "LeadRegrowFortifiedCamo",
+        "count": 50,
+        "score": 1716.0000000000005,
+        "bounds": [
+            {
+                "lowerBounds": 49,
+                "upperBounds": 75
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "CeramicRegrowFortifiedCamo x25 [50-60]",
+        "bloon": "CeramicRegrowFortifiedCamo",
+        "count": 25,
+        "score": 3420.0000000000005,
+        "bounds": [
+            {
+                "lowerBounds": 50,
+                "upperBounds": 60
+            }
+        ],
+        "end": 20
+    },
+    {
+        "name": "CeramicRegrow x40 [50-55]",
+        "bloon": "CeramicRegrow",
+        "count": 40,
+        "score": 4576,
+        "bounds": [
+            {
+                "lowerBounds": 50,
+                "upperBounds": 55
+            }
+        ],
+        "end": 30
+    },
+    {
+        "name": "CeramicRegrowFortifiedCamo x13 [50-65]",
+        "bloon": "CeramicRegrowFortifiedCamo",
+        "count": 13,
+        "score": 1778.4,
+        "bounds": [
+            {
+                "lowerBounds": 50,
+                "upperBounds": 65
+            }
+        ],
+        "end": 7.994
+    },
+    {
+        "name": "CeramicRegrow x60 [50-99]",
+        "bloon": "CeramicRegrow",
+        "count": 60,
+        "score": 12355.2,
+        "bounds": [
+            {
+                "lowerBounds": 50,
+                "upperBounds": 99
+            }
+        ],
+        "end": 1.777
+    },
+    {
+        "name": "Moab x1 [51-71]",
+        "bloon": "Moab",
+        "count": 1,
+        "score": 616,
+        "bounds": [
+            {
+                "lowerBounds": 51,
+                "upperBounds": 71
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Bfb x1 [51-61]",
+        "bloon": "Bfb",
+        "count": 1,
+        "score": 3164,
+        "bounds": [
+            {
+                "lowerBounds": 51,
+                "upperBounds": 61
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "Moab x1 [51-99]",
+        "bloon": "Moab",
+        "count": 1,
+        "score": 616,
+        "bounds": [
+            {
+                "lowerBounds": 51,
+                "upperBounds": 99
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x1 [51-81]",
+        "bloon": "Moab",
+        "count": 1,
+        "score": 616,
+        "bounds": [
+            {
+                "lowerBounds": 51,
+                "upperBounds": 81
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x1 [51-81]",
+        "bloon": "Moab",
+        "count": 1,
+        "score": 616,
+        "bounds": [
+            {
+                "lowerBounds": 51,
+                "upperBounds": 81
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x10 [51-70]",
+        "bloon": "Moab",
+        "count": 10,
+        "score": 6160,
+        "bounds": [
+            {
+                "lowerBounds": 51,
+                "upperBounds": 70
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Bfb x1 [51-99]",
+        "bloon": "Bfb",
+        "count": 1,
+        "score": 3164,
+        "bounds": [
+            {
+                "lowerBounds": 51,
+                "upperBounds": 99
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Moab x1 [51-71]",
+        "bloon": "Moab",
+        "count": 1,
+        "score": 616,
+        "bounds": [
+            {
+                "lowerBounds": 51,
+                "upperBounds": 71
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x1 [51-81]",
+        "bloon": "Moab",
+        "count": 1,
+        "score": 616,
+        "bounds": [
+            {
+                "lowerBounds": 51,
+                "upperBounds": 81
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x1 [51-71]",
+        "bloon": "Moab",
+        "count": 1,
+        "score": 616,
+        "bounds": [
+            {
+                "lowerBounds": 51,
+                "upperBounds": 71
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Moab x11 [52-70]",
+        "bloon": "Moab",
+        "count": 11,
+        "score": 6776,
+        "bounds": [
+            {
+                "lowerBounds": 52,
+                "upperBounds": 70
+            }
+        ],
+        "end": 6
+    },
+    {
+        "name": "CeramicCamo x72 [55-99]",
+        "bloon": "CeramicCamo",
+        "count": 72,
+        "score": 14826.240000000002,
+        "bounds": [
+            {
+                "lowerBounds": 55,
+                "upperBounds": 99
+            }
+        ],
+        "end": 1.204166
+    },
+    {
+        "name": "Moab x5 [56-66]",
+        "bloon": "Moab",
+        "count": 5,
+        "score": 2464,
+        "bounds": [
+            {
+                "lowerBounds": 56,
+                "upperBounds": 66
+            }
+        ],
+        "end": 6
+    },
+    {
+        "name": "Moab x5 [56-76]",
+        "bloon": "Moab",
+        "count": 5,
+        "score": 2464,
+        "bounds": [
+            {
+                "lowerBounds": 56,
+                "upperBounds": 76
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "BfbFortified x2 [56-66]",
+        "bloon": "BfbFortified",
+        "count": 2,
+        "score": 7718.400000000001,
+        "bounds": [
+            {
+                "lowerBounds": 56,
+                "upperBounds": 66
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "MoabFortified x2 [58-78]",
+        "bloon": "MoabFortified",
+        "count": 2,
+        "score": 1369.6000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 58,
+                "upperBounds": 78
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "MoabFortified x3 [59-89]",
+        "bloon": "MoabFortified",
+        "count": 3,
+        "score": 2568,
+        "bounds": [
+            {
+                "lowerBounds": 59,
+                "upperBounds": 89
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "MoabFortified x3 [59-79]",
+        "bloon": "MoabFortified",
+        "count": 3,
+        "score": 2054.4,
+        "bounds": [
+            {
+                "lowerBounds": 59,
+                "upperBounds": 79
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "LeadRegrowFortifiedCamo x250 [59-99]",
+        "bloon": "LeadRegrowFortifiedCamo",
+        "count": 250,
+        "score": 8580.000000000002,
+        "bounds": [
+            {
+                "lowerBounds": 59,
+                "upperBounds": 99
+            }
+        ],
+        "end": 30
+    },
+    {
+        "name": "Moab x18 [59-99]",
+        "bloon": "Moab",
+        "count": 18,
+        "score": 12196.800000000001,
+        "bounds": [
+            {
+                "lowerBounds": 59,
+                "upperBounds": 99
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Bfb x1 [61-71]",
+        "bloon": "Bfb",
+        "count": 1,
+        "score": 3164,
+        "bounds": [
+            {
+                "lowerBounds": 61,
+                "upperBounds": 71
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Bfb x1 [61-81]",
+        "bloon": "Bfb",
+        "count": 1,
+        "score": 3164,
+        "bounds": [
+            {
+                "lowerBounds": 61,
+                "upperBounds": 81
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "BfbFortified x5 [61-86]",
+        "bloon": "BfbFortified",
+        "count": 5,
+        "score": 19296,
+        "bounds": [
+            {
+                "lowerBounds": 61,
+                "upperBounds": 86
+            }
+        ],
+        "end": 11
+    },
+    {
+        "name": "Zomg x1 [61-81]",
+        "bloon": "Zomg",
+        "count": 1,
+        "score": 16656,
+        "bounds": [
+            {
+                "lowerBounds": 61,
+                "upperBounds": 81
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Bfb x2 [63-71]",
+        "bloon": "Bfb",
+        "count": 2,
+        "score": 5062.400000000001,
+        "bounds": [
+            {
+                "lowerBounds": 63,
+                "upperBounds": 71
+            }
+        ],
+        "end": 6
+    },
+    {
+        "name": "Bfb x4 [65-76]",
+        "bloon": "Bfb",
+        "count": 4,
+        "score": 10124.800000000001,
+        "bounds": [
+            {
+                "lowerBounds": 65,
+                "upperBounds": 76
+            }
+        ],
+        "end": 7
+    },
+    {
+        "name": "RainbowRegrow x500 [65-80]",
+        "bloon": "RainbowRegrow",
+        "count": 500,
+        "score": 28435.000000000004,
+        "bounds": [
+            {
+                "lowerBounds": 65,
+                "upperBounds": 80
+            }
+        ],
+        "end": 60
+    },
+    {
+        "name": "MoabFortified x20 [66-81]",
+        "bloon": "MoabFortified",
+        "count": 20,
+        "score": 17120,
+        "bounds": [
+            {
+                "lowerBounds": 66,
+                "upperBounds": 81
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "Zomg x2 [68-81]",
+        "bloon": "Zomg",
+        "count": 2,
+        "score": 26649.600000000002,
+        "bounds": [
+            {
+                "lowerBounds": 68,
+                "upperBounds": 81
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "MoabFortified x20 [69-99]",
+        "bloon": "MoabFortified",
+        "count": 20,
+        "score": 18832,
+        "bounds": [
+            {
+                "lowerBounds": 69,
+                "upperBounds": 99
+            }
+        ],
+        "end": 8
+    },
+    {
+        "name": "Bfb x10 [69-99]",
+        "bloon": "Bfb",
+        "count": 10,
+        "score": 31640,
+        "bounds": [
+            {
+                "lowerBounds": 69,
+                "upperBounds": 99
+            }
+        ],
+        "end": 7
+    },
+    {
+        "name": "Zomg x2 [70-99]",
+        "bloon": "Zomg",
+        "count": 2,
+        "score": 26649.600000000002,
+        "bounds": [
+            {
+                "lowerBounds": 70,
+                "upperBounds": 99
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "LeadRegrowFortifiedCamo x50 [70-99]",
+        "bloon": "LeadRegrowFortifiedCamo",
+        "count": 50,
+        "score": 2807.9988,
+        "bounds": [
+            {
+                "lowerBounds": 70,
+                "upperBounds": 99
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "Bfb x1 [71-81]",
+        "bloon": "Bfb",
+        "count": 1,
+        "score": 3164,
+        "bounds": [
+            {
+                "lowerBounds": 71,
+                "upperBounds": 81
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Bfb x1 [71-91]",
+        "bloon": "Bfb",
+        "count": 1,
+        "score": 3164,
+        "bounds": [
+            {
+                "lowerBounds": 71,
+                "upperBounds": 91
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Bfb x9 [73-81]",
+        "bloon": "Bfb",
+        "count": 9,
+        "score": 22780.800000000003,
+        "bounds": [
+            {
+                "lowerBounds": 73,
+                "upperBounds": 81
+            }
+        ],
+        "end": 15
+    },
+    {
+        "name": "Bfb x2 [74-89]",
+        "bloon": "Bfb",
+        "count": 2,
+        "score": 5062.400000000001,
+        "bounds": [
+            {
+                "lowerBounds": 74,
+                "upperBounds": 89
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Bfb x5 [74-99]",
+        "bloon": "Bfb",
+        "count": 5,
+        "score": 12656,
+        "bounds": [
+            {
+                "lowerBounds": 74,
+                "upperBounds": 99
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Zomg x4 [75-81]",
+        "bloon": "Zomg",
+        "count": 4,
+        "score": 53299.200000000004,
+        "bounds": [
+            {
+                "lowerBounds": 75,
+                "upperBounds": 81
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "Bfb x8 [76-89]",
+        "bloon": "Bfb",
+        "count": 8,
+        "score": 25312,
+        "bounds": [
+            {
+                "lowerBounds": 76,
+                "upperBounds": 89
+            }
+        ],
+        "end": 7
+    },
+    {
+        "name": "MoabFortified x20 [76-91]",
+        "bloon": "MoabFortified",
+        "count": 20,
+        "score": 18832,
+        "bounds": [
+            {
+                "lowerBounds": 76,
+                "upperBounds": 91
+            }
+        ],
+        "end": 7
+    },
+    {
+        "name": "Bfb x3 [77-99]",
+        "bloon": "Bfb",
+        "count": 3,
+        "score": 9492,
+        "bounds": [
+            {
+                "lowerBounds": 77,
+                "upperBounds": 99
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Bfb x10 [79-99]",
+        "bloon": "Bfb",
+        "count": 10,
+        "score": 31640,
+        "bounds": [
+            {
+                "lowerBounds": 79,
+                "upperBounds": 99
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "BfbFortified x5 [80-99]",
+        "bloon": "BfbFortified",
+        "count": 5,
+        "score": 19296,
+        "bounds": [
+            {
+                "lowerBounds": 80,
+                "upperBounds": 99
+            }
+        ],
+        "end": 9
+    },
+    {
+        "name": "Zomg x4 [80-99]",
+        "bloon": "Zomg",
+        "count": 4,
+        "score": 53299.200000000004,
+        "bounds": [
+            {
+                "lowerBounds": 80,
+                "upperBounds": 99
+            }
+        ],
+        "end": 6
+    },
+    {
+        "name": "Zomg x6 [80-81]",
+        "bloon": "Zomg",
+        "count": 6,
+        "score": 99936,
+        "bounds": [
+            {
+                "lowerBounds": 80,
+                "upperBounds": 81
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "RainbowRegrowCamo x50 [80-99]",
+        "bloon": "RainbowRegrowCamo",
+        "count": 50,
+        "score": 5075.9985,
+        "bounds": [
+            {
+                "lowerBounds": 80,
+                "upperBounds": 99
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "Bfb x10 [81-91]",
+        "bloon": "Bfb",
+        "count": 10,
+        "score": 25312,
+        "bounds": [
+            {
+                "lowerBounds": 81,
+                "upperBounds": 91
+            }
+        ],
+        "end": 12
+    },
+    {
+        "name": "Ddt x2 [81-99]",
+        "bloon": "DdtCamo",
+        "count": 2,
+        "score": 1436.16,
+        "bounds": [
+            {
+                "lowerBounds": 81,
+                "upperBounds": 99
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "Bfb x1 [81-91]",
+        "bloon": "Bfb",
+        "count": 1,
+        "score": 3164,
+        "bounds": [
+            {
+                "lowerBounds": 81,
+                "upperBounds": 91
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Moab x30 [81-99]",
+        "bloon": "Moab",
+        "count": 30,
+        "score": 20328,
+        "bounds": [
+            {
+                "lowerBounds": 81,
+                "upperBounds": 99
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "Ddt x3 [83-93]",
+        "bloon": "DdtCamo",
+        "count": 3,
+        "score": 2154.2400000000002,
+        "bounds": [
+            {
+                "lowerBounds": 83,
+                "upperBounds": 93
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "BfbFortified x8 [83-99]",
+        "bloon": "BfbFortified",
+        "count": 8,
+        "score": 30873.600000000002,
+        "bounds": [
+            {
+                "lowerBounds": 83,
+                "upperBounds": 99
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "Bfb x8 [84-99]",
+        "bloon": "Bfb",
+        "count": 8,
+        "score": 25312,
+        "bounds": [
+            {
+                "lowerBounds": 84,
+                "upperBounds": 99
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Zomg x6 [85-99]",
+        "bloon": "Zomg",
+        "count": 6,
+        "score": 79948.8,
+        "bounds": [
+            {
+                "lowerBounds": 85,
+                "upperBounds": 99
+            }
+        ],
+        "end": 13
+    },
+    {
+        "name": "ZomgFortified x2 [85-99]",
+        "bloon": "ZomgFortified",
+        "count": 2,
+        "score": 43673.600000000006,
+        "bounds": [
+            {
+                "lowerBounds": 85,
+                "upperBounds": 99
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "BfbFortified x10 [85-99]",
+        "bloon": "BfbFortified",
+        "count": 10,
+        "score": 38592,
+        "bounds": [
+            {
+                "lowerBounds": 85,
+                "upperBounds": 99
+            }
+        ],
+        "end": 18
+    },
+    {
+        "name": "Bfb x20 [86-99]",
+        "bloon": "Bfb",
+        "count": 20,
+        "score": 63280,
+        "bounds": [
+            {
+                "lowerBounds": 86,
+                "upperBounds": 99
+            }
+        ],
+        "end": 12
+    },
+    {
+        "name": "Moab x50 [86-99]",
+        "bloon": "Moab",
+        "count": 50,
+        "score": 33880,
+        "bounds": [
+            {
+                "lowerBounds": 86,
+                "upperBounds": 99
+            }
+        ],
+        "end": 20
+    },
+    {
+        "name": "DdtFortified x2 [86-96]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 2,
+        "score": 2210.5600000000004,
+        "bounds": [
+            {
+                "lowerBounds": 86,
+                "upperBounds": 96
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "MoabFortified x50 [86-99]",
+        "bloon": "MoabFortified",
+        "count": 50,
+        "score": 42800,
+        "bounds": [
+            {
+                "lowerBounds": 86,
+                "upperBounds": 99
+            }
+        ],
+        "end": 25
+    },
+    {
+        "name": "Bfb x25 [88-99]",
+        "bloon": "Bfb",
+        "count": 25,
+        "score": 79100,
+        "bounds": [
+            {
+                "lowerBounds": 88,
+                "upperBounds": 99
+            }
+        ],
+        "end": 17
+    },
+    {
+        "name": "Ddt x9 [88-99]",
+        "bloon": "DdtCamo",
+        "count": 9,
+        "score": 8078.400000000001,
+        "bounds": [
+            {
+                "lowerBounds": 88,
+                "upperBounds": 99
+            }
+        ],
+        "end": 6
+    },
+    {
+        "name": "MoabFortified x50 [89-99]",
+        "bloon": "MoabFortified",
+        "count": 50,
+        "score": 47080.00000000001,
+        "bounds": [
+            {
+                "lowerBounds": 89,
+                "upperBounds": 99
+            }
+        ],
+        "end": 20
+    },
+    {
+        "name": "DdtFortified x4 [89-96]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 4,
+        "score": 4421.120000000001,
+        "bounds": [
+            {
+                "lowerBounds": 89,
+                "upperBounds": 96
+            }
+        ],
+        "end": 7.5
+    },
+    {
+        "name": "Zomg x8 [90-99]",
+        "bloon": "Zomg",
+        "count": 8,
+        "score": 133248,
+        "bounds": [
+            {
+                "lowerBounds": 90,
+                "upperBounds": 99
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "CeramicRegrowFortifiedCamo x50 [90-99]",
+        "bloon": "CeramicRegrowFortifiedCamo",
+        "count": 50,
+        "score": 12311.994,
+        "bounds": [
+            {
+                "lowerBounds": 90,
+                "upperBounds": 99
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "PurpleRegrowCamo x50 [90-99]",
+        "bloon": "PurpleRegrowCamo",
+        "count": 50,
+        "score": 1188.0005,
+        "bounds": [
+            {
+                "lowerBounds": 90,
+                "upperBounds": 99
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "Bfb x10 [91-99]",
+        "bloon": "Bfb",
+        "count": 10,
+        "score": 25312,
+        "bounds": [
+            {
+                "lowerBounds": 91,
+                "upperBounds": 99
+            }
+        ],
+        "end": 15
+    },
+    {
+        "name": "Moab x60 [91-99]",
+        "bloon": "Moab",
+        "count": 60,
+        "score": 40656,
+        "bounds": [
+            {
+                "lowerBounds": 91,
+                "upperBounds": 99
+            }
+        ],
+        "end": 12
+    },
+    {
+        "name": "BfbFortified x30 [91-99]",
+        "bloon": "BfbFortified",
+        "count": 30,
+        "score": 115776,
+        "bounds": [
+            {
+                "lowerBounds": 91,
+                "upperBounds": 99
+            }
+        ],
+        "end": 30
+    },
+    {
+        "name": "Bad x1 [100-100]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 1,
+        "bounds": [
+            {
+                "lowerBounds": 100,
+                "upperBounds": 100
+            }
+        ],
+        "end": 20
+    },
+    {
+        "name": "BfbFortified x8 (R120) [101-120]",
+        "bloon": "BfbFortified",
+        "count": 8,
+        "score": 38592,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Bfb x10 (R120) [101-120]",
+        "bloon": "Bfb",
+        "count": 10,
+        "score": 34804,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Ddt x8 (R120) [101-120]",
+        "bloon": "DdtCamo",
+        "count": 8,
+        "score": 7180.8,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "MoabFortified x24 (R120) [101-120]",
+        "bloon": "MoabFortified",
+        "count": 24,
+        "score": 22598.4,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Purple x1110 (R120) [101-120]",
+        "bloon": "Purple",
+        "count": 1110,
+        "score": 21978,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 0.2
+    },
+    {
+        "name": "PurpleCamo x555 (R120) [101-120]",
+        "bloon": "PurpleCamo",
+        "count": 555,
+        "score": 12087.900000000001,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 0.1
+    },
+    {
+        "name": "PurpleFortified x555 (R120) [101-120]",
+        "bloon": "PurpleCamo",
+        "count": 555,
+        "score": 12087.900000000001,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 0.1
+    },
+    {
+        "name": "MoabFortified x10 (R120) [101-120]",
+        "bloon": "MoabFortified",
+        "count": 10,
+        "score": 9416,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Bfb x24 (R120) [101-120]",
+        "bloon": "Bfb",
+        "count": 24,
+        "score": 83529.6,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "ZomgFortified x6 (R120) [101-120]",
+        "bloon": "ZomgFortified",
+        "count": 6,
+        "score": 131020.8,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 15
+    },
+    {
+        "name": "Ddt x2 (R120) [101-120]",
+        "bloon": "DdtCamo",
+        "count": 2,
+        "score": 1795.2,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "BfbFortified x12 (R120) [101-120]",
+        "bloon": "BfbFortified",
+        "count": 12,
+        "score": 63676.8,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "CeramicFortifiedCamo x104 (R110) [101-110]",
+        "bloon": "CeramicFortifiedCamo",
+        "count": 104,
+        "score": 23474.88,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 110
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Zomg x16 (R120) [101-120]",
+        "bloon": "Zomg",
+        "count": 16,
+        "score": 213196.80000000002,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 20
+    },
+    {
+        "name": "MoabFortified x20 (R120) [101-120]",
+        "bloon": "MoabFortified",
+        "count": 20,
+        "score": 18832,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "DdtFortified x3 (R110) [101-110]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 3,
+        "score": 3315.84,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 110
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x20 (R120) [101-120]",
+        "bloon": "Moab",
+        "count": 20,
+        "score": 13552.000000000002,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "CeramicRegrowFortified x52 (R110) [101-110]",
+        "bloon": "CeramicRegrowFortified",
+        "count": 52,
+        "score": 11737.44,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 110
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "ZomgFortified x10 (R120) [101-120]",
+        "bloon": "ZomgFortified",
+        "count": 6,
+        "score": 131020.8,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 27
+    },
+    {
+        "name": "Zomg x6 (R120) [101-120]",
+        "bloon": "Zomg",
+        "count": 6,
+        "score": 79948.8,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "Zomg x12 (R120) [101-120]",
+        "bloon": "Zomg",
+        "count": 12,
+        "score": 159897.6,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 20
+    },
+    {
+        "name": "Bfb x5 (R120) [101-120]",
+        "bloon": "Bfb",
+        "count": 5,
+        "score": 12656,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 6
+    },
+    {
+        "name": "DdtFortified x8 (R120) [101-120]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 8,
+        "score": 11052.800000000001,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 6
+    },
+    {
+        "name": "Moab x48 (R120) [101-120]",
+        "bloon": "Moab",
+        "count": 48,
+        "score": 32524.800000000003,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 120
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "CeramicRegrowFortifiedCamo x52 (R110) [101-110]",
+        "bloon": "CeramicRegrowFortifiedCamo",
+        "count": 52,
+        "score": 9959.035,
+        "bounds": [
+            {
+                "lowerBounds": 101,
+                "upperBounds": 110
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Bad x1 (R9999) [111-162]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 55760,
+        "bounds": [
+            {
+                "lowerBounds": 111,
+                "upperBounds": 162
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "CeramicRegrowFortified x104 (R120) [111-120], [163-163]",
+        "bloon": "CeramicRegrowFortified",
+        "count": 104,
+        "score": 23474.88,
+        "bounds": [
+            {
+                "lowerBounds": 111,
+                "upperBounds": 120
+            },
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "CeramicRegrowFortifiedCamo x104 (R120) [111-120], [163-163]",
+        "bloon": "CeramicRegrowFortifiedCamo",
+        "count": 104,
+        "score": 25608.960000000003,
+        "bounds": [
+            {
+                "lowerBounds": 111,
+                "upperBounds": 120
+            },
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "CeramicFortifiedCamo x208 (R120) [111-120], [163-163]",
+        "bloon": "CeramicFortifiedCamo",
+        "count": 208,
+        "score": 46949.76,
+        "bounds": [
+            {
+                "lowerBounds": 111,
+                "upperBounds": 120
+            },
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "BfbFortified x12 [121-130]",
+        "bloon": "BfbFortified",
+        "count": 12,
+        "score": 63676.8,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 4.375
+    },
+    {
+        "name": "Zomg x12 [121-130]",
+        "bloon": "Zomg",
+        "count": 12,
+        "score": 159897.6,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 18
+    },
+    {
+        "name": "Bfb x5 [121-130]",
+        "bloon": "Bfb",
+        "count": 5,
+        "score": 12656,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 5.25
+    },
+    {
+        "name": "MoabFortified x24 [121-130]",
+        "bloon": "MoabFortified",
+        "count": 24,
+        "score": 22598.4,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 3.75
+    },
+    {
+        "name": "Ddt x18 [121-130]",
+        "bloon": "DdtCamo",
+        "count": 18,
+        "score": 17772.480000000003,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 4.5
+    },
+    {
+        "name": "Bfb x10 [121-130]",
+        "bloon": "Bfb",
+        "count": 10,
+        "score": 34804,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 3.5
+    },
+    {
+        "name": "ZomgFortified x10 [121-130]",
+        "bloon": "ZomgFortified",
+        "count": 10,
+        "score": 218368,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 24
+    },
+    {
+        "name": "MoabFortified x10 [121-130]",
+        "bloon": "MoabFortified",
+        "count": 10,
+        "score": 9416,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "DdtFortified x2 [121-130]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 2,
+        "score": 2763.2000000000003,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Bad x1 [121-162]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 55760,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 162
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "Ddt x6 [121-130]",
+        "bloon": "DdtCamo",
+        "count": 6,
+        "score": 5385.6,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "Moab x48 [121-130]",
+        "bloon": "Moab",
+        "count": 48,
+        "score": 32524.800000000003,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 7.5
+    },
+    {
+        "name": "DdtFortified x4 [121-130]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 4,
+        "score": 6079.040000000001,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Moab x20 [121-130]",
+        "bloon": "Moab",
+        "count": 20,
+        "score": 13552.000000000002,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Bfb x24 [121-130]",
+        "bloon": "Bfb",
+        "count": 24,
+        "score": 83529.6,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 8.75
+    },
+    {
+        "name": "DdtFortified x6 [121-130]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 6,
+        "score": 9118.560000000001,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Zomg x16 [121-130]",
+        "bloon": "Zomg",
+        "count": 16,
+        "score": 213196.80000000002,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 18
+    },
+    {
+        "name": "BfbFortified x8 [121-130]",
+        "bloon": "BfbFortified",
+        "count": 8,
+        "score": 42451.200000000004,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "Zomg x6 [121-130]",
+        "bloon": "Zomg",
+        "count": 6,
+        "score": 79948.8,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 8
+    },
+    {
+        "name": "MoabFortified x20 [121-130]",
+        "bloon": "MoabFortified",
+        "count": 20,
+        "score": 30816,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "ZomgFortified x6 [121-130]",
+        "bloon": "ZomgFortified",
+        "count": 6,
+        "score": 131020.8,
+        "bounds": [
+            {
+                "lowerBounds": 121,
+                "upperBounds": 130
+            }
+        ],
+        "end": 13.5
+    },
+    {
+        "name": "Moab x48 [131-140]",
+        "bloon": "Moab",
+        "count": 48,
+        "score": 32524.800000000003,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "MoabFortified x10 [131-140]",
+        "bloon": "MoabFortified",
+        "count": 10,
+        "score": 9416,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "ZomgFortified x10 [131-140]",
+        "bloon": "ZomgFortified",
+        "count": 10,
+        "score": 218368,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 21
+    },
+    {
+        "name": "Bfb x10 [131-140]",
+        "bloon": "Bfb",
+        "count": 10,
+        "score": 34804,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "Ddt x6 [131-140]",
+        "bloon": "DdtCamo",
+        "count": 6,
+        "score": 5385.6,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "DdtFortified x12 [131-140]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 12,
+        "score": 18237.120000000003,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "ZomgFortified x6 [131-140]",
+        "bloon": "ZomgFortified",
+        "count": 6,
+        "score": 131020.8,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 12
+    },
+    {
+        "name": "Zomg x6 [131-140]",
+        "bloon": "Zomg",
+        "count": 6,
+        "score": 79948.8,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 7
+    },
+    {
+        "name": "Zomg x16 [131-140]",
+        "bloon": "Zomg",
+        "count": 16,
+        "score": 213196.80000000002,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 16
+    },
+    {
+        "name": "Moab x20 [131-140]",
+        "bloon": "Moab",
+        "count": 20,
+        "score": 22176,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 1.5
+    },
+    {
+        "name": "DdtFortified x8 [131-140]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 8,
+        "score": 12158.080000000002,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "MoabFortified x20 [131-140]",
+        "bloon": "MoabFortified",
+        "count": 20,
+        "score": 30816,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Zomg x12 [131-140]",
+        "bloon": "Zomg",
+        "count": 12,
+        "score": 159897.6,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 16
+    },
+    {
+        "name": "BfbFortified x12 [131-140]",
+        "bloon": "BfbFortified",
+        "count": 12,
+        "score": 63676.8,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 3.75
+    },
+    {
+        "name": "BfbFortified x8 [131-140]",
+        "bloon": "BfbFortified",
+        "count": 8,
+        "score": 42451.200000000004,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Bfb x24 [131-140]",
+        "bloon": "Bfb",
+        "count": 24,
+        "score": 83529.6,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 7.5
+    },
+    {
+        "name": "Bad x1 [131-162], [164-199], [201-262]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 55760,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            },
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "DdtFortified x4 [131-140]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 4,
+        "score": 5526.400000000001,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Ddt x18 [131-140]",
+        "bloon": "DdtCamo",
+        "count": 18,
+        "score": 17772.480000000003,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 4.5
+    },
+    {
+        "name": "Bfb x5 [131-140]",
+        "bloon": "Bfb",
+        "count": 5,
+        "score": 15820,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 4.5
+    },
+    {
+        "name": "MoabFortified x24 [131-140]",
+        "bloon": "MoabFortified",
+        "count": 24,
+        "score": 22598.4,
+        "bounds": [
+            {
+                "lowerBounds": 131,
+                "upperBounds": 140
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "ZomgFortified x7 [141-150]",
+        "bloon": "ZomgFortified",
+        "count": 7,
+        "score": 152857.6,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 12
+    },
+    {
+        "name": "Bad x1 [141-162], [164-199], [201-262]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 55760,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            },
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "MoabFortified x11 [141-150]",
+        "bloon": "MoabFortified",
+        "count": 11,
+        "score": 13182.4,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "MoabFortified x22 [141-150]",
+        "bloon": "MoabFortified",
+        "count": 22,
+        "score": 33897.6,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "DdtFortified x8 [141-150]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 8,
+        "score": 12158.080000000002,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "Zomg x13 [141-150]",
+        "bloon": "Zomg",
+        "count": 13,
+        "score": 173222.40000000002,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 16
+    },
+    {
+        "name": "Bfb x11 [141-150]",
+        "bloon": "Bfb",
+        "count": 11,
+        "score": 38284.4,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "Ddt x6 [141-150]",
+        "bloon": "DdtCamo",
+        "count": 6,
+        "score": 5924.160000000001,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "Zomg x18 [141-150]",
+        "bloon": "Zomg",
+        "count": 18,
+        "score": 299808,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 16
+    },
+    {
+        "name": "BfbFortified x9 [141-150]",
+        "bloon": "BfbFortified",
+        "count": 9,
+        "score": 47757.600000000006,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Ddt x18 [141-150]",
+        "bloon": "DdtCamo",
+        "count": 18,
+        "score": 17772.480000000003,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Moab x20 [141-150]",
+        "bloon": "Moab",
+        "count": 20,
+        "score": 22176,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Bfb x6 [141-150]",
+        "bloon": "Bfb",
+        "count": 6,
+        "score": 18984,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 4.5
+    },
+    {
+        "name": "MoabFortified x26 [141-150]",
+        "bloon": "MoabFortified",
+        "count": 26,
+        "score": 31158.399999999998,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "BfbFortified x13 [141-150]",
+        "bloon": "BfbFortified",
+        "count": 13,
+        "score": 68983.20000000001,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 3.5
+    },
+    {
+        "name": "Bfb x27 [141-150]",
+        "bloon": "Bfb",
+        "count": 27,
+        "score": 93970.8,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 7.5
+    },
+    {
+        "name": "DdtFortified x12 [141-150]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 12,
+        "score": 18237.120000000003,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 3.5
+    },
+    {
+        "name": "ZomgFortified x11 [141-150]",
+        "bloon": "ZomgFortified",
+        "count": 11,
+        "score": 240204.80000000002,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 21
+    },
+    {
+        "name": "Zomg x7 [141-150]",
+        "bloon": "Zomg",
+        "count": 7,
+        "score": 93273.6,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 7
+    },
+    {
+        "name": "Moab x48 [141-150]",
+        "bloon": "Moab",
+        "count": 48,
+        "score": 41395.2,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "DdtFortified x4 [141-150]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 4,
+        "score": 6079.040000000001,
+        "bounds": [
+            {
+                "lowerBounds": 141,
+                "upperBounds": 150
+            }
+        ],
+        "end": 1.5
+    },
+    {
+        "name": "Moab x48 [151-160]",
+        "bloon": "Moab",
+        "count": 48,
+        "score": 53222.4,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "Bfb x29 [151-160]",
+        "bloon": "Bfb",
+        "count": 29,
+        "score": 100931.6,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 7
+    },
+    {
+        "name": "ZomgFortified x7 [151-160]",
+        "bloon": "ZomgFortified",
+        "count": 7,
+        "score": 152857.6,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 10.5
+    },
+    {
+        "name": "MoabFortified x28 [151-160]",
+        "bloon": "MoabFortified",
+        "count": 28,
+        "score": 33555.2,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "BfbFortified x10 [151-160]",
+        "bloon": "BfbFortified",
+        "count": 10,
+        "score": 53064.00000000001,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Zomg x7 [151-160]",
+        "bloon": "Zomg",
+        "count": 7,
+        "score": 116592,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 6
+    },
+    {
+        "name": "Ddt x6 [151-160]",
+        "bloon": "DdtCamo",
+        "count": 6,
+        "score": 5924.160000000001,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Zomg x20 [151-160]",
+        "bloon": "Zomg",
+        "count": 20,
+        "score": 333120,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 16
+    },
+    {
+        "name": "Bad x1 [151-162], [164-199], [201-262]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 55760,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            },
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "ZomgFortified x12 [151-160]",
+        "bloon": "ZomgFortified",
+        "count": 12,
+        "score": 262041.6,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 21
+    },
+    {
+        "name": "DdtFortified x14 [151-160]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 14,
+        "score": 21276.640000000003,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 3.5
+    },
+    {
+        "name": "BfbFortified x14 [151-160]",
+        "bloon": "BfbFortified",
+        "count": 14,
+        "score": 74289.6,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 3.5
+    },
+    {
+        "name": "Bfb x12 [151-160]",
+        "bloon": "Bfb",
+        "count": 12,
+        "score": 41764.8,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "DdtFortified x6 [151-160]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 6,
+        "score": 9118.560000000001,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 1.5
+    },
+    {
+        "name": "Bfb x8 [151-160]",
+        "bloon": "Bfb",
+        "count": 8,
+        "score": 25312,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 4.5
+    },
+    {
+        "name": "Zomg x13 [151-160]",
+        "bloon": "Zomg",
+        "count": 13,
+        "score": 173222.40000000002,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 14
+    },
+    {
+        "name": "MoabFortified x24 [151-160]",
+        "bloon": "MoabFortified",
+        "count": 24,
+        "score": 36979.200000000004,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Ddt x18 [151-160]",
+        "bloon": "DdtCamo",
+        "count": 18,
+        "score": 17772.480000000003,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 3.5
+    },
+    {
+        "name": "MoabFortified x12 [151-160]",
+        "bloon": "MoabFortified",
+        "count": 12,
+        "score": 14380.8,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "DdtFortified x10 [151-160]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 10,
+        "score": 15197.600000000004,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "Moab x24 [151-160]",
+        "bloon": "Moab",
+        "count": 24,
+        "score": 26611.2,
+        "bounds": [
+            {
+                "lowerBounds": 151,
+                "upperBounds": 160
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Ddt x6 [161-162], [164-199]",
+        "bloon": "DdtCamo",
+        "count": 6,
+        "score": 9694.080000000002,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "MoabFortified x28 [161-162], [164-199]",
+        "bloon": "MoabFortified",
+        "count": 28,
+        "score": 33555.2,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "Zomg x13 [161-162], [164-199]",
+        "bloon": "Zomg",
+        "count": 13,
+        "score": 173222.40000000002,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 14
+    },
+    {
+        "name": "Zomg x7 [161-162], [164-199]",
+        "bloon": "Zomg",
+        "count": 7,
+        "score": 116592,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 6
+    },
+    {
+        "name": "Bfb x8 [161-162], [164-199]",
+        "bloon": "Bfb",
+        "count": 8,
+        "score": 25312,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 4.5
+    },
+    {
+        "name": "Ddt x6 [161-162], [164-199]",
+        "bloon": "DdtCamo",
+        "count": 6,
+        "score": 5924.160000000001,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Moab x24 [161-162], [164-199]",
+        "bloon": "Moab",
+        "count": 24,
+        "score": 26611.2,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "DdtFortified x6 [161-162], [164-199]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 6,
+        "score": 9118.560000000001,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 1.5
+    },
+    {
+        "name": "BfbFortified x10 [161-162], [164-199]",
+        "bloon": "BfbFortified",
+        "count": 10,
+        "score": 53064.00000000001,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Zomg x20 [161-162], [164-199]",
+        "bloon": "Zomg",
+        "count": 20,
+        "score": 333120,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 16
+    },
+    {
+        "name": "MoabFortified x24 [161-162], [164-199]",
+        "bloon": "MoabFortified",
+        "count": 24,
+        "score": 36979.200000000004,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Bfb x29 [161-162], [164-199]",
+        "bloon": "Bfb",
+        "count": 29,
+        "score": 100931.6,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 7
+    },
+    {
+        "name": "ZomgFortified x7 [161-162], [164-199]",
+        "bloon": "ZomgFortified",
+        "count": 7,
+        "score": 152857.6,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 10.5
+    },
+    {
+        "name": "Moab x48 [161-162], [164-199]",
+        "bloon": "Moab",
+        "count": 48,
+        "score": 53222.4,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "MoabFortified x12 [161-162], [164-199]",
+        "bloon": "MoabFortified",
+        "count": 12,
+        "score": 14380.8,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Bfb x12 [161-162], [164-199]",
+        "bloon": "Bfb",
+        "count": 12,
+        "score": 41764.8,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "BfbFortified x14 [161-162], [164-199]",
+        "bloon": "BfbFortified",
+        "count": 14,
+        "score": 74289.6,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 3.5
+    },
+    {
+        "name": "DdtFortified x10 [161-162], [164-199]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 10,
+        "score": 15197.600000000004,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "DdtFortified x14 [161-162], [164-199]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 14,
+        "score": 21276.640000000003,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 3.5
+    },
+    {
+        "name": "Ddt x18 [161-162], [164-199]",
+        "bloon": "DdtCamo",
+        "count": 18,
+        "score": 17772.480000000003,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 3.5
+    },
+    {
+        "name": "ZomgFortified x12 [161-162], [164-199]",
+        "bloon": "ZomgFortified",
+        "count": 12,
+        "score": 262041.6,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 21
+    },
+    {
+        "name": "BfbFortified x10 [161-162], [164-199]",
+        "bloon": "BfbFortified",
+        "count": 10,
+        "score": 53064.00000000001,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "ZomgFortified x7 [161-162], [164-199]",
+        "bloon": "ZomgFortified",
+        "count": 7,
+        "score": 191072,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Moab x24 [161-162], [164-199]",
+        "bloon": "Moab",
+        "count": 24,
+        "score": 26611.2,
+        "bounds": [
+            {
+                "lowerBounds": 161,
+                "upperBounds": 162
+            },
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "LeadRegrowFortifiedCamo x100 (R163) [163-163]",
+        "bloon": "LeadRegrowFortifiedCamo",
+        "count": 100,
+        "score": 5616.000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "LeadRegrowCamo x100 (R163) [163-163]",
+        "bloon": "LeadRegrowCamo",
+        "count": 100,
+        "score": 4968.000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "CeramicFortifiedCamo x333 (R163) [163-163]",
+        "bloon": "CeramicFortifiedCamo",
+        "count": 333,
+        "score": 75164.76000000001,
+        "bounds": [
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "CeramicRegrowFortifiedCamo x450 (R163) [163-163]",
+        "bloon": "CeramicRegrowFortifiedCamo",
+        "count": 450,
+        "score": 110808.00000000001,
+        "bounds": [
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "LeadFortifiedCamo x100 (R163) [163-163]",
+        "bloon": "LeadFortifiedCamo",
+        "count": 100,
+        "score": 5148,
+        "bounds": [
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "LeadRegrowFortifiedCamo x100 (R163) [163-163]",
+        "bloon": "LeadRegrowFortifiedCamo",
+        "count": 100,
+        "score": 5616.000000000001,
+        "bounds": [
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "CeramicFortified x333 (R163) [163-163]",
+        "bloon": "CeramicFortified",
+        "count": 333,
+        "score": 68331.6,
+        "bounds": [
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "CeramicRegrowCamo x1000 (R163) [163-163]",
+        "bloon": "CeramicRegrowCamo",
+        "count": 1000,
+        "score": 224640.00000000003,
+        "bounds": [
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "CeramicRegrowFortifiedCamo x700 (R163) [163-163]",
+        "bloon": "CeramicRegrowFortifiedCamo",
+        "count": 700,
+        "score": 172368.00000000003,
+        "bounds": [
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "CeramicRegrowFortified x333 (R163) [163-163]",
+        "bloon": "CeramicRegrowFortified",
+        "count": 333,
+        "score": 75164.76000000001,
+        "bounds": [
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "LeadRegrowFortified x100 (R163) [163-163]",
+        "bloon": "LeadRegrowFortified",
+        "count": 100,
+        "score": 5148,
+        "bounds": [
+            {
+                "lowerBounds": 163,
+                "upperBounds": 163
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "BadFortified x1 (r9999) [164-199], [201-262], [264-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 98360,
+        "bounds": [
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            },
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "Bad x2 (R164+) [164-199], [201-262]",
+        "bloon": "Bad",
+        "count": 2,
+        "score": 89216,
+        "bounds": [
+            {
+                "lowerBounds": 164,
+                "upperBounds": 199
+            },
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Bad x1 (R171+) [171-199], [201-262], [264-9999]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 25000,
+        "bounds": [
+            {
+                "lowerBounds": 171,
+                "upperBounds": 199
+            },
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Bad x2 (R181+) [181-199], [201-262]",
+        "bloon": "Bad",
+        "count": 2,
+        "score": 89216,
+        "bounds": [
+            {
+                "lowerBounds": 181,
+                "upperBounds": 199
+            },
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "Bad x1 (R191+) [191-199], [201-262], [264-9999]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 25000,
+        "bounds": [
+            {
+                "lowerBounds": 191,
+                "upperBounds": 199
+            },
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "BadFortified x3 (R200 Custom) [200-200]",
+        "bloon": "BadFortified",
+        "count": 3,
+        "score": 236064,
+        "bounds": [
+            {
+                "lowerBounds": 200,
+                "upperBounds": 200
+            }
+        ],
+        "end": 20
+    },
+    {
+        "name": "MoabFortified x24 [201-263]",
+        "bloon": "MoabFortified",
+        "count": 24,
+        "score": 36979.200000000004,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 263
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "MoabFortified x28 [201-263]",
+        "bloon": "MoabFortified",
+        "count": 28,
+        "score": 43142.4,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 263
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "MoabFortified x12 [201-263]",
+        "bloon": "MoabFortified",
+        "count": 12,
+        "score": 18489.600000000002,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 263
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Moab x24 [201-263]",
+        "bloon": "Moab",
+        "count": 24,
+        "score": 26611.2,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 263
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "Moab x24 [201-263]",
+        "bloon": "Moab",
+        "count": 24,
+        "score": 26611.2,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 263
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Moab x48 [201-263]",
+        "bloon": "Moab",
+        "count": 48,
+        "score": 53222.4,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 263
+            }
+        ],
+        "end": 1.5
+    },
+    {
+        "name": "BfbFortified x10 [201-262], [264-9999]",
+        "bloon": "BfbFortified",
+        "count": 10,
+        "score": 86832,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Bfb x8 [201-262], [264-9999]",
+        "bloon": "Bfb",
+        "count": 8,
+        "score": 27843.2,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "ZomgFortified x7 [201-262], [264-9999]",
+        "bloon": "ZomgFortified",
+        "count": 7,
+        "score": 210179.2,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1.5
+    },
+    {
+        "name": "Zomg x13 [201-262], [264-9999]",
+        "bloon": "Zomg",
+        "count": 13,
+        "score": 238180.80000000002,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 3.5
+    },
+    {
+        "name": "Zomg x7 [201-262], [264-9999]",
+        "bloon": "Zomg",
+        "count": 7,
+        "score": 128251.20000000001,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1.5
+    },
+    {
+        "name": "BfbFortified x14 [201-262], [264-9999]",
+        "bloon": "BfbFortified",
+        "count": 14,
+        "score": 74289.6,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1.5
+    },
+    {
+        "name": "Ddt x32 [201-262], [264-9999]",
+        "bloon": "DdtCamo",
+        "count": 32,
+        "score": 51701.76,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Bfb x29 [201-262], [264-9999]",
+        "bloon": "Bfb",
+        "count": 29,
+        "score": 128458.4,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 2.5
+    },
+    {
+        "name": "ZomgFortified x7 [201-262], [264-9999]",
+        "bloon": "ZomgFortified",
+        "count": 7,
+        "score": 210179.2,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 3
+    },
+    {
+        "name": "Ddt x12 [201-262], [264-9999]",
+        "bloon": "DdtCamo",
+        "count": 12,
+        "score": 19388.160000000003,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "Ddt x12 [201-262], [264-9999]",
+        "bloon": "DdtCamo",
+        "count": 12,
+        "score": 19388.160000000003,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Zomg x20 [201-262], [264-9999]",
+        "bloon": "Zomg",
+        "count": 20,
+        "score": 366432.00000000006,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 4
+    },
+    {
+        "name": "BadFortified x1 (R201+) [201-262], [264-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 50000,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "DdtFortified x12 [201-262], [264-9999]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 12,
+        "score": 23210.88,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "DdtFortified x20 [201-262], [264-9999]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 20,
+        "score": 49737.600000000006,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "DdtFortified x28 [201-262], [264-9999]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 28,
+        "score": 69632.64000000001,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "BfbFortified x10 [201-262], [264-9999]",
+        "bloon": "BfbFortified",
+        "count": 10,
+        "score": 53064.00000000001,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "ZomgFortified x12 [201-262], [264-9999]",
+        "bloon": "ZomgFortified",
+        "count": 12,
+        "score": 360307.2,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "BadFortified x1 (R211+) [211-262], [264-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 98360,
+        "bounds": [
+            {
+                "lowerBounds": 211,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Bfb x12 [201-262], [264-9999]",
+        "bloon": "Bfb",
+        "count": 12,
+        "score": 41764.8,
+        "bounds": [
+            {
+                "lowerBounds": 201,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1.5
+    },
+    {
+        "name": "BadFortified x1 (R221+) [221-262], [264-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 50000,
+        "bounds": [
+            {
+                "lowerBounds": 221,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "Guaranteed Bad x1 (R231+) [231-262], [264-9999]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 1,
+        "bounds": [
+            {
+                "lowerBounds": 231,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "BadFortified x1 (R241+) [241-262], [264-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 50000,
+        "bounds": [
+            {
+                "lowerBounds": 241,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Guaranteed BadFortified x1 (R251+) [251-262], [264-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 1,
+        "bounds": [
+            {
+                "lowerBounds": 251,
+                "upperBounds": 262
+            },
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Ddt x30 (R263) [263-263]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 30,
+        "score": 45592.80000000001,
+        "bounds": [
+            {
+                "lowerBounds": 263,
+                "upperBounds": 263
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Moab x36 (R263+) [263-9999]",
+        "bloon": "Moab",
+        "count": 36,
+        "score": 39916.8,
+        "bounds": [
+            {
+                "lowerBounds": 263,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "Moab x36 (R263+) [263-9999]",
+        "bloon": "Moab",
+        "count": 36,
+        "score": 39916.8,
+        "bounds": [
+            {
+                "lowerBounds": 263,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "Ddt x30 (R263) [263-263]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 30,
+        "score": 45592.80000000001,
+        "bounds": [
+            {
+                "lowerBounds": 263,
+                "upperBounds": 263
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "DdtFortified x100 (R263) [263-263]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 100,
+        "score": 248688,
+        "bounds": [
+            {
+                "lowerBounds": 263,
+                "upperBounds": 263
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "DdtFortified x100 (R263) [263-263]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 100,
+        "score": 248688,
+        "bounds": [
+            {
+                "lowerBounds": 263,
+                "upperBounds": 263
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "MoabFortified x36 (R263+) [263-9999]",
+        "bloon": "MoabFortified",
+        "count": 36,
+        "score": 55468.8,
+        "bounds": [
+            {
+                "lowerBounds": 263,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "MoabFortified x44 (R263+) [263-9999]",
+        "bloon": "MoabFortified",
+        "count": 44,
+        "score": 67795.2,
+        "bounds": [
+            {
+                "lowerBounds": 263,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "MoabFortified x72 (R263+) [263-9999]",
+        "bloon": "MoabFortified",
+        "count": 72,
+        "score": 110937.6,
+        "bounds": [
+            {
+                "lowerBounds": 263,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Moab x144 (R263+) [263-9999]",
+        "bloon": "Moab",
+        "count": 144,
+        "score": 159667.2,
+        "bounds": [
+            {
+                "lowerBounds": 263,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Ddt x30 (R263) [263-263]",
+        "bloon": "DdtFortifiedCamo",
+        "count": 30,
+        "score": 45592.80000000001,
+        "bounds": [
+            {
+                "lowerBounds": 263,
+                "upperBounds": 263
+            }
+        ],
+        "end": 5
+    },
+    {
+        "name": "Bad x1 (264+) [264-9999]",
+        "bloon": "Bad",
+        "count": 2,
+        "score": 50000,
+        "bounds": [
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Bad x1 (R264+) [264-9999]",
+        "bloon": "Bad",
+        "count": 3,
+        "score": 75000,
+        "bounds": [
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 2
+    },
+    {
+        "name": "BadFortified x1 (R264+) [264-9999]",
+        "bloon": "BadFortified",
+        "count": 2,
+        "score": 100000,
+        "bounds": [
+            {
+                "lowerBounds": 264,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Bad x1 (R271+) [271-9999]",
+        "bloon": "Bad",
+        "count": 2,
+        "score": 50000,
+        "bounds": [
+            {
+                "lowerBounds": 271,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "BadFortified x1 (R281+) [281-9999]",
+        "bloon": "BadFortified",
+        "count": 2,
+        "score": 100000,
+        "bounds": [
+            {
+                "lowerBounds": 281,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Bad x1 (R291+) [291-9999]",
+        "bloon": "Bad",
+        "count": 2,
+        "score": 50000,
+        "bounds": [
+            {
+                "lowerBounds": 291,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "BadFortified x1 (R301+) [301-9999]",
+        "bloon": "BadFortified",
+        "count": 2,
+        "score": 100000,
+        "bounds": [
+            {
+                "lowerBounds": 301,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Guaranteed Bad x1 (R311+) [311-9999]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 1,
+        "bounds": [
+            {
+                "lowerBounds": 311,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "Guaranteed BadFortified x1 (R321+) [321-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 1,
+        "bounds": [
+            {
+                "lowerBounds": 321,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "Bad x1 (R331+) [331-9999]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 25000,
+        "bounds": [
+            {
+                "lowerBounds": 331,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "BadFortified x1 (R341+) [341-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 50000,
+        "bounds": [
+            {
+                "lowerBounds": 341,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Bad x1 (R351+) [351-9999]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 25000,
+        "bounds": [
+            {
+                "lowerBounds": 351,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "BadFortified x1 (R361+) [361-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 50000,
+        "bounds": [
+            {
+                "lowerBounds": 361,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Bad x1 (R371+) [371-9999]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 25000,
+        "bounds": [
+            {
+                "lowerBounds": 371,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "BadFortified x1 (R381+) [381-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 50000,
+        "bounds": [
+            {
+                "lowerBounds": 381,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Guaranteed Bad x1 (R391+) [391-9999]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 391,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Guaranteed BadFortified x1 (R401+) [401-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 401,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "BadFortified x1 (R9999) [411-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 50000,
+        "bounds": [
+            {
+                "lowerBounds": 411,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Guaranteed Bad x1 (R411+) [411-9999]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 411,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Bad x1 (R9999) [421-9999]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 25000,
+        "bounds": [
+            {
+                "lowerBounds": 421,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Guaranteed BadFortified x1 (R9999) [421-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 421,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Guaranteed Bad x1 (R9999) [431-9999]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 431,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Guaranteed BadFortified x1 (R9999) [431-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 431,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Guaranteed Bad x1 (R9999) [441-9999]",
+        "bloon": "Bad",
+        "count": 1,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 441,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Guaranteed BadFortified x1 (R9999) [441-9999]",
+        "bloon": "BadFortified",
+        "count": 1,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 441,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Guaranteed Bad x2 (R9999) [451-9999]",
+        "bloon": "Bad",
+        "count": 2,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 451,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Guaranteed BadFortified x2 (R9999) [451-9999]",
+        "bloon": "BadFortified",
+        "count": 2,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 451,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Guaranteed BadFortified x2 (R9999) [461-9999]",
+        "bloon": "BadFortified",
+        "count": 2,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 461,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Guaranteed Bad x2 (R9999) [461-9999]",
+        "bloon": "Bad",
+        "count": 2,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 461,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Guaranteed BadFortified x2 (R9999) [471-9999]",
+        "bloon": "BadFortified",
+        "count": 2,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 471,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Guaranteed Bad x2 (R9999) [471-9999]",
+        "bloon": "Bad",
+        "count": 2,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 471,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Guaranteed BadFortified x3 (R9999) [481-9999]",
+        "bloon": "BadFortified",
+        "count": 3,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 481,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Guaranteed Bad x3 (R9999) [481-9999]",
+        "bloon": "Bad",
+        "count": 2,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 481,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Guaranteed BadFortified x3 (R9999) [491-9999]",
+        "bloon": "BadFortified",
+        "count": 3,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 491,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Guaranteed Bad x3 (R9999) [491-9999]",
+        "bloon": "Bad",
+        "count": 3,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 491,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Guaranteed BadFortified x3 (R9999) [501-9999]",
+        "bloon": "BadFortified",
+        "count": 3,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 501,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Guaranteed Bad x3 (R9999) [501-9999]",
+        "bloon": "Bad",
+        "count": 3,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 501,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0.5
+    },
+    {
+        "name": "Guaranteed BadFortified x5 (R1000) [511-9999]",
+        "bloon": "BadFortified",
+        "count": 5,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 511,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "Guaranteed Bad x5 (R1000) [511-9999]",
+        "bloon": "Bad",
+        "count": 5,
+        "score": 2,
+        "bounds": [
+            {
+                "lowerBounds": 511,
+                "upperBounds": 9999
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "BadFortified x100 (The End/Failsafe) [10000-10000], [10006-10133701]",
+        "bloon": "BadFortified",
+        "count": 100,
+        "score": 1,
+        "bounds": [
+            {
+                "lowerBounds": 1987,
+                "upperBounds": 10000
+            },
+            {
+                "lowerBounds": 10006,
+                "upperBounds": 10133701
+            }
+        ],
+        "end": 0
+    },
+    {
+        "name": "BadFortified x100 (The agAind) [10000-10000], [10006-10133701]",
+        "bloon": "BadFortified",
+        "count": 100,
+        "score": 1,
+        "bounds": [
+            {
+                "lowerBounds": 10000,
+                "upperBounds": 10000
+            },
+            {
+                "lowerBounds": 10006,
+                "upperBounds": 10133701
+            }
+        ],
+        "end": 15
+    },
+    {
+        "name": "CeramicFortified (Test) [10001-10001]",
+        "bloon": "CeramicFortified",
+        "count": 9999,
+        "score": 1,
+        "bounds": [
+            {
+                "lowerBounds": 10001,
+                "upperBounds": 10001
+            }
+        ],
+        "end": 10
+    },
+    {
+        "name": "Moab x100 (Test) [10002-10002]",
+        "bloon": "Moab",
+        "count": 100,
+        "score": 1,
+        "bounds": [
+            {
+                "lowerBounds": 10002,
+                "upperBounds": 10002
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Bfb x100 (Test) [10003-10003]",
+        "bloon": "Bfb",
+        "count": 100,
+        "score": 1,
+        "bounds": [
+            {
+                "lowerBounds": 10003,
+                "upperBounds": 10003
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Zomg x100 (Test) [10004-10004]",
+        "bloon": "Zomg",
+        "count": 100,
+        "score": 1,
+        "bounds": [
+            {
+                "lowerBounds": 10004,
+                "upperBounds": 10004
+            }
+        ],
+        "end": 1
+    },
+    {
+        "name": "Ddt x100 (Test) [10005-10005]",
+        "bloon": "DdtCamo",
+        "count": 100,
+        "score": 1,
+        "bounds": [
+            {
+                "lowerBounds": 10005,
+                "upperBounds": 10005
+            }
+        ],
+        "end": 1
+    }
+]
